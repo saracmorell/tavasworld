@@ -52,7 +52,7 @@ img, svg, video { max-width: 100%; }
 .hero-sun { width: 160px; height: 160px; object-fit: contain; margin: 0 auto 16px; display: block; animation: riseIn 1.1s ease 0.1s both, breathe 6s ease-in-out 1.2s infinite; }
 @keyframes breathe { 0%,100% { filter: drop-shadow(0 0 30px rgba(212,168,83,0.15)); transform: scale(1); } 50% { filter: drop-shadow(0 0 60px rgba(212,168,83,0.35)); transform: scale(1.04); } }
 .hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.95rem, 4.2vw, 3.05rem); font-weight: 700; color: var(--cream); line-height: 1.12; letter-spacing: -0.01em; margin-bottom: 20px; animation: riseIn 1.2s ease 0.2s both; }
-.hero-wordmark { font-family: 'Libre Baskerville', serif; font-size: clamp(1.05rem, 1.6vw, 1.35rem); font-weight: 400; letter-spacing: 0.24em; text-transform: uppercase; color: var(--cream); margin: 0 0 20px; line-height: 1.2; animation: riseIn 1.15s ease 0.16s both; }
+.hero-wordmark { font-family: 'Jost', 'Montserrat', sans-serif; font-size: clamp(1.1rem, 1.7vw, 1.4rem); font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--cream); margin: 0 0 20px; line-height: 1.2; animation: riseIn 1.15s ease 0.16s both; }
     .hero-wordmark span { color: var(--gold); background: linear-gradient(90deg, #F6CF6A, #EC8A45 50%, #D0566A); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
     .hero-brand-line { font-family: 'Playfair Display', serif; font-size: clamp(1.15rem, 2.4vw, 1.55rem); color: var(--cream); max-width: 720px; margin: 0 auto 30px; line-height: 1.6; animation: riseIn 1.2s ease 0.36s both; }
 .hero-brand-line em { color: var(--gold); font-style: italic; }
@@ -212,6 +212,15 @@ img, svg, video { max-width: 100%; }
 @keyframes drawPath { to { stroke-dashoffset: 0; } }
 @keyframes sunRise { to { transform: scale(1); opacity: 1; } }
 @keyframes sunGlow { 0%,100% { filter: drop-shadow(0 0 0 rgba(236,138,69,0)); } 50% { filter: drop-shadow(0 0 10px rgba(236,138,69,.55)); } }
+/* Sun effects (Sara, 2026-12-02): warm halo, and a glossy highlight on the sun that catches the light and sparkles */
+.hero-logo .tw-halo { transform-box: fill-box; transform-origin: center; opacity: 0; animation: haloIn .9s ease 1.85s forwards, haloBreathe 5s ease-in-out 2.75s infinite; }
+.hero-logo .tw-sparkle { transform-box: fill-box; transform-origin: center; opacity: 0; filter: drop-shadow(0 0 3px rgba(255,248,230,.95)); animation: sparkle 6s ease-out 2.2s infinite; }
+.hero-logo .tw-glint { transform-box: fill-box; transform-origin: center; opacity: 0; animation: glintIn .5s ease 2.1s forwards, glintFlare 6s ease-out 2.2s infinite; }
+@keyframes haloIn { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+@keyframes haloBreathe { 0%,100% { opacity: .85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+@keyframes sparkle { 0% { opacity: 0; transform: scale(.3); } 5% { opacity: .95; transform: scale(1); } 12% { opacity: 0; transform: scale(.5); } 100% { opacity: 0; transform: scale(.3); } }
+@keyframes glintIn { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
+@keyframes glintFlare { 0% { opacity: .8; transform: scale(1); } 5% { opacity: 1; transform: scale(1.5); } 14% { opacity: .8; transform: scale(1); } 100% { opacity: .8; transform: scale(1); } }
 .hero-intro { font-family: 'Playfair Display', serif; font-size: clamp(1.02rem, 1.6vw, 1.2rem); color: var(--cream-mid); max-width: 660px; margin: 0 auto 36px; line-height: 1.7; animation: riseIn 1.2s ease 0.4s both; }
 .hero-products { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; width: 100%; max-width: 1200px; margin: 0 auto; animation: riseIn 1.3s ease 0.55s both; }
 .prod-card { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 26px 22px 24px; border-radius: 20px; text-decoration: none; color: var(--cream);
@@ -253,7 +262,7 @@ img, svg, video { max-width: 100%; }
   .hero-intro { font-size: 1rem; line-height: 1.6; margin-bottom: 28px; }
 }
 @media (max-width: 768px) { .hero-logo { width: 120px; height: 120px; } .hero { padding: 104px 20px 56px; } }
-@media (prefers-reduced-motion: reduce) { .hero-glow { animation: none; } .hero-logo .tw-path { animation: none; stroke-dashoffset: 0; } .hero-logo .tw-sun { animation: none; transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .hero-glow { animation: none; } .hero-logo .tw-path { animation: none; stroke-dashoffset: 0; } .hero-logo .tw-sun { animation: none; transform: none; opacity: 1; } .hero-logo .tw-halo, .hero-logo .tw-glint { animation: none; opacity: 1; } .hero-logo .tw-sparkle { animation: none; opacity: 0; } }
     /* ══ SUNSET BUTTONS (same as Library & Contact) ══ */
     .btn-primary-gold, .btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); border: none; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
     .btn-primary-gold:hover, .btn-primary-gold:focus-visible, .btn-ghost:hover, .btn-ghost:focus-visible { background-position: 100% 0; color: var(--choc-deep); text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(236,138,69,0.38); border: none; }
@@ -323,10 +332,17 @@ img, svg, video { max-width: 100%; }
       <div class="hero-glow" aria-hidden="true"></div>
       <p class="hero-eyebrow shimmer">Inspired by Freedom &middot; Navigating Life with Intention</p>
       <svg class="hero-logo" viewBox="0 0 200 200" role="img" aria-label="Tavas World logo">
-        <defs><linearGradient id="twg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF6A"/><stop offset=".55" stop-color="#EC8A45"/><stop offset="1" stop-color="#D0566A"/></linearGradient></defs>
+        <defs>
+          <linearGradient id="twg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF6A"/><stop offset=".55" stop-color="#EC8A45"/><stop offset="1" stop-color="#D0566A"/></linearGradient>
+          <radialGradient id="twHalo"><stop offset=".35" stop-color="#F6CF6A" stop-opacity=".55"/><stop offset=".6" stop-color="#EC8A45" stop-opacity=".18"/><stop offset="1" stop-color="#EC8A45" stop-opacity="0"/></radialGradient>
+          <radialGradient id="twGlint"><stop offset="0" stop-color="#FFFBEF" stop-opacity=".95"/><stop offset=".45" stop-color="#FFF1C9" stop-opacity=".55"/><stop offset="1" stop-color="#FFF1C9" stop-opacity="0"/></radialGradient>
+        </defs>
         <g transform="translate(-2,8)">
+          <circle class="tw-halo" cx="164" cy="48" r="46" fill="url(#twHalo)"/>
           <path class="tw-path" d="M18 56 H100 M59 56 V152 L88 96 L117 152 L144 78" fill="none" stroke="url(#twg)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
           <circle class="tw-sun" cx="164" cy="48" r="24" fill="url(#twg)"/>
+          <circle class="tw-glint" cx="172" cy="38" r="7" fill="url(#twGlint)"/>
+          <path class="tw-sparkle" d="M172 30 C172.6 36.4 173.6 37.4 180 38 C173.6 38.6 172.6 39.6 172 46 C171.4 39.6 170.4 38.6 164 38 C170.4 37.4 171.4 36.4 172 30 Z" fill="#FFF8E6"/>
         </g>
       </svg>
       <p class="hero-wordmark">Tavas <span>World</span></p>

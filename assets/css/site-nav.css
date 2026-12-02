@@ -1,3 +1,6 @@
+/* Tavas World wordmark font: Jost SemiBold, the same as the Tavas App and Tavas Tales wordmarks (Sara, 2026-12-02) */
+@font-face { font-family: "Jost"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/jost-latin-600-normal.woff2") format("woff2"); }
+
 /* ============================================================
    TAVAS WORLD — MASTER NAVIGATION
    Single source of truth for the site header on every page.
@@ -52,11 +55,11 @@
 }
 
 .header-logo-text {
-  font-family: 'Libre Baskerville', serif;
+  font-family: 'Jost', 'Montserrat', sans-serif;
   color: var(--tw-nav-cream);
-  font-size: 0.9rem;
-  font-weight: 400;
-  letter-spacing: 0.16em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
   white-space: nowrap;
 }
 
@@ -145,8 +148,8 @@
   }
 
   .header-logo-text {
-    font-size: 0.8rem;
-    letter-spacing: 0.12em;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
   }
 
   #navbar {
@@ -217,10 +220,10 @@
 }
 
 .site-footer .footer-logo-text {
-  font-family: 'Libre Baskerville', Georgia, serif;
-  font-size: 0.85rem;
-  font-weight: 400;
-  letter-spacing: 0.16em;
+  font-family: 'Jost', 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--tw-nav-cream);
   white-space: nowrap;
