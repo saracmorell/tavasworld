@@ -10,6 +10,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Friends &amp; Family | Tavas World</title>
   <meta name="description" content="Friends and family of Tavas World: a Montana adventure blog, Salomon Farms &amp; Trucking, and music by SHOTA.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.tavasworld.com/friends.html">
+  <meta property="og:title" content="Friends &amp; Family | Tavas World">
+  <meta property="og:description" content="Friends and family of Tavas World: a Montana adventure blog, Salomon Farms &amp; Trucking, and music by SHOTA.">
+  <meta property="og:image" content="https://www.tavasworld.com/assets/img/tavasworld-share-tw.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
@@ -46,7 +54,7 @@
     .btn-outline-gold:hover { border-color: var(--gold-dim); color: var(--gold); text-decoration: none; }
 
     /* ══ SECTIONS ══ */
-    .section { padding: 72px 32px; }
+    .section { padding: 56px 32px; }
     .section-alt { background: var(--choc-dark); }
     .section-inner { max-width: 1100px; margin: 0 auto; width: 100%; text-align: center; }
     .sec-label { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
@@ -55,8 +63,7 @@
     .divider { border: none; border-top: 0.5px solid rgba(212,168,83,0.07); }
 
     /* ══ FAVORITES ══ */
-    .page-hero { padding: 36px 32px 30px; }
-    .section { padding: 52px 32px; }
+    .section { padding: 56px 32px; }
     .fav-head { margin-bottom: 26px !important; }
     .disclosure { font-family: 'Montserrat', sans-serif; font-size: 0.8rem; color: var(--cream-low); max-width: 640px; margin: 0 auto; line-height: 1.7; }
     .jump { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
@@ -81,6 +88,11 @@
     .fav-site { font-family: 'Montserrat', sans-serif; font-size: 0.7rem; letter-spacing: 0.08em; color: var(--gold); text-transform: lowercase; }
     .fav-card .btn-gold { margin-top: 4px; padding: 12px 26px; }
     @media (max-width: 768px) { .fav-grid .fav-card { flex-basis: 100%; max-width: 360px; } }
+    @media (max-width: 768px) { .page-hero { padding: 40px 20px 34px; } .section { padding: 44px 20px; } }
+    /* ══ SUNSET BUTTONS (same as Library & Contact) ══ */
+    .btn-gold, .btn-outline-gold { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); border: none; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
+    .btn-gold:hover, .btn-gold:focus-visible, .btn-outline-gold:hover, .btn-outline-gold:focus-visible { background-position: 100% 0; color: var(--choc-deep); text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(236,138,69,0.38); border: none; }
+    @media (prefers-reduced-motion: reduce) { .btn-gold, .btn-outline-gold { transition: none; } }
   </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 </head>
@@ -152,6 +164,14 @@
             <span class="footer-logo-text">TAVAS <span>WORLD</span></span>
           </a>
           <p class="footer-tagline">Navigating life with intention.</p>
+          <nav class="footer-social" aria-label="Tavas World on social media">
+            <a href="https://www.facebook.com/TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/tavasworld/" target="_blank" rel="noopener" aria-label="Tavas World on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@tavasworldhq" target="_blank" rel="noopener" aria-label="Tavas World on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="https://x.com/TavasWorldLLC" target="_blank" rel="noopener" aria-label="Tavas World on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/company/109286368/" target="_blank" rel="noopener" aria-label="Tavas World on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </nav>
         </div>
       </div>
       <div class="footer-bottom">

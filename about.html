@@ -10,6 +10,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Sara | Tavas World</title>
   <meta name="description" content="Meet Sara C. Morell, children's book author, tech founder, and creator of Tavas World. Her story of resilience, creativity, and building something real.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.tavasworld.com/about.html">
+  <meta property="og:title" content="About Sara | Tavas World">
+  <meta property="og:description" content="Meet Sara C. Morell, children's book author, tech founder, and creator of Tavas World. Her story of resilience, creativity, and building something real.">
+  <meta property="og:image" content="https://www.tavasworld.com/assets/img/tavasworld-share-tw.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
@@ -82,7 +90,7 @@
     }
 
     /* ══ SECTIONS ══ */
-    .section { padding: 72px 32px; }
+    .section { padding: 56px 32px; }
     .section-alt { background: var(--choc-dark); }
     .section-inner {
       max-width: 1100px; margin: 0 auto; width: 100%; text-align: center;
@@ -247,7 +255,7 @@
     /* ══ MOBILE ══ */
     @media (max-width: 768px) {
       .page-hero { padding: 40px 20px 34px; }
-      .section { padding: 52px 20px; }
+      .section { padding: 44px 20px; }
       .story-wrap { grid-template-columns: 1fr; gap: 36px; text-align: center; }
       .story-photo-col { position: static; }
       .story-text p { text-align: left; }
@@ -259,6 +267,12 @@
     @media (max-width: 480px) {
       .values-grid { grid-template-columns: 1fr; }
     }
+    /* ══ SUNSET BUTTONS (same as Library & Contact) ══ */
+    .btn-gold, .btn-outline-gold { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); border: none; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
+    .btn-gold:hover, .btn-gold:focus-visible, .btn-outline-gold:hover, .btn-outline-gold:focus-visible { background-position: 100% 0; color: var(--choc-deep); text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(236,138,69,0.38); border: none; }
+    .btn-gold::after, .btn-outline-gold::after { content: "\2192"; display: inline-block; transition: transform 0.3s ease; }
+    .btn-gold:hover::after, .btn-gold:focus-visible::after, .btn-outline-gold:hover::after, .btn-outline-gold:focus-visible::after { transform: translateX(4px); }
+    @media (prefers-reduced-motion: reduce) { .btn-gold, .btn-outline-gold { transition: none; } }
   </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 </head>
@@ -320,7 +334,7 @@
 
             <p>With a father in the Army, Sara spent her childhood moving often alongside her brother, and that adaptability never left her. That experience became the heartbeat of <em>The Adventures of Raspen &amp; Sylas</em>, a children's book series that blends meaningful life lessons with enchanting storytelling. The series was born from the belief that every child deserves to feel seen, heard, and uplifted.</p>
 
-            <p>From raising <strong>three boys on a farm filled with llamas, a yak, and Barbados sheep</strong> to mentoring others through life's harder chapters, Sara has always channeled lived experience into something bigger than herself. That same drive led her to build Tavas, an AI-powered wellness and productivity app designed for real people managing real life. What started as a personal need became a fully launched iPhone and Android app, built founder-led from the ground up.</p>
+            <p>From raising <strong>three boys on a farm filled with llamas, a yak, and Barbados sheep</strong> to mentoring others through life's harder chapters, Sara has always channeled lived experience into something bigger than herself. That same drive led her to build Tavas, an AI-powered wellness and peptide companion designed for real people managing real life. What started as a personal need became a fully launched iPhone and Android app, built founder-led from the ground up.</p>
 
             <p>Today, Sara brings her technical, creative, and entrepreneurial talents together under <em>Tavas World</em>, a brand dedicated to freedom, storytelling, growth, and building tools that actually help people. When she isn't writing or building, she's kayaking, hiking, or finding inspiration somewhere outside.</p>
           </div>
@@ -336,7 +350,7 @@
       <div class="section-inner">
         <div class="sec-label">What TAVAS Means</div>
         <div class="sec-title">One name. Every path.</div>
-        <div class="sec-sub">TAVAS isn't just a name. It's a promise. It began with two meanings and grew into one brand for your career, your wellness, and your stories.</div>
+        <div class="sec-sub">TAVAS isn't just a name. It's a promise. It first stood for two things, The Author's Virtual Assistant Studio and The AI Virtual Assistant System, and grew into one brand for your career, your wellness, and your stories.</div>
         <div class="tavas-meaning">
           <div class="tavas-card">
             <div class="tavas-tag">Author Brand</div>
@@ -369,7 +383,7 @@
           <div class="value-card">
             <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c8 0 14-6 14-14C11 5 5 11 5 19z"/><path d="M5 19l8-8"/></svg></div>
             <h3>Resilience</h3>
-            <p>Built through real life: farming, moving, juggling multiple jobs, and building anyway.</p>
+            <p>Built through real life: raising boys on a farm, starting over when life changed, and creating Tavas World from the ground up.</p>
           </div>
           <div class="value-card">
             <div class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z"/></svg></div>
@@ -420,6 +434,14 @@
             <span class="footer-logo-text">TAVAS <span>WORLD</span></span>
           </a>
           <p class="footer-tagline">Navigating life with intention.</p>
+          <nav class="footer-social" aria-label="Tavas World on social media">
+            <a href="https://www.facebook.com/TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/tavasworld/" target="_blank" rel="noopener" aria-label="Tavas World on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@tavasworldhq" target="_blank" rel="noopener" aria-label="Tavas World on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="https://x.com/TavasWorldLLC" target="_blank" rel="noopener" aria-label="Tavas World on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/company/109286368/" target="_blank" rel="noopener" aria-label="Tavas World on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </nav>
         </div>
       </div>
       <div class="footer-bottom">

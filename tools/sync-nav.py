@@ -39,6 +39,15 @@ FOOTER_UTILITY = [
     ('privacy.html',                                              'Privacy', ''),
 ]
 
+FOOTER_SOCIAL = [
+    ('https://www.facebook.com/TavasWorldHQ',      'facebook',  'Tavas World on Facebook'),
+    ('https://www.instagram.com/tavasworld/',      'instagram', 'Tavas World on Instagram'),
+    ('https://www.tiktok.com/@tavasworldhq',       'tiktok',    'Tavas World on TikTok'),
+    ('https://www.youtube.com/@TavasWorldHQ',      'youtube',   'Tavas World on YouTube'),
+    ('https://x.com/TavasWorldLLC',                'twitter-x', 'Tavas World on X'),
+    ('https://www.linkedin.com/company/109286368/', 'linkedin',  'Tavas World on LinkedIn'),
+]
+
 FOOTER_TAGLINE = 'Navigating life with intention.'
 FOOTER_COPY = '&copy; 2026 Tavas World LLC. All rights reserved.'
 
@@ -110,6 +119,11 @@ def build_footer(indent='  '):
     out.append(f'{i}        </a>')
     if FOOTER_TAGLINE:
         out.append(f'{i}        <p class="footer-tagline">{FOOTER_TAGLINE}</p>')
+    if FOOTER_SOCIAL:
+        out.append(f'{i}        <nav class="footer-social" aria-label="Tavas World on social media">')
+        for href, icon, label in FOOTER_SOCIAL:
+            out.append(f'{i}          <a href="{href}" target="_blank" rel="noopener" aria-label="{label}"><i class="bi bi-{icon}" aria-hidden="true"></i></a>')
+        out.append(f'{i}        </nav>')
     out.append(f'{i}      </div>')
     out.append(f'{i}    </div>')
     out.append(f'{i}    <div class="footer-bottom">')
