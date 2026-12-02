@@ -389,6 +389,12 @@
     .page-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(2rem, 3.8vw, 2.9rem); font-weight: 700; color: var(--cream); margin: 0 0 12px; line-height: 1.2; }
     .page-hero p { font-family: 'Playfair Display', serif; font-size: 1.08rem; color: var(--cream-mid); max-width: 720px; margin: 0 auto; line-height: 1.7; }
 
+    /* ══ HOLIDAY GIFTING (hides itself after Dec 26) ══ */
+    .holiday { background: linear-gradient(90deg, rgba(246,207,106,0.10), rgba(236,138,69,0.14), rgba(246,207,106,0.10)); border-bottom: 0.5px solid var(--border); padding: 16px 24px; text-align: center; }
+    .holiday-label { font-family: 'Montserrat', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-right: 12px; }
+    .holiday-text { font-family: 'Playfair Display', serif; font-size: 1.02rem; color: var(--cream); }
+    @media (max-width: 768px) { .holiday-label { display: block; margin: 0 0 4px; } }
+
     /* ══ BUTTONS — one sunset button for every action on this page ══ */
     .btn-gold, .btn-outline-gold, .book-card-cta, .signup-btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: none; border-radius: 999px; cursor: pointer; line-height: 1.3; text-align: center; max-width: 100%; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
     .btn-gold::before, .btn-outline-gold::before, .book-card-cta::before, .signup-btn::before { content: ""; position: absolute; top: 0; left: -70%; width: 50%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,248,230,0.6), transparent); transform: skewX(-20deg); pointer-events: none; }
@@ -533,6 +539,12 @@
       <div class="sec-label">Tavas Library</div>
       <h1>Children's Books by Sara C. Morell</h1>
       <p>Picture books that build character and coloring books that teach real-world jobs.</p>
+    </div>
+
+    <!-- ══ HOLIDAY GIFTING ══ -->
+    <div class="holiday" id="holiday" data-until="2026-12-26">
+      <span class="holiday-label">Holiday Gifting</span>
+      <span class="holiday-text">Gifts that last: stories and coloring books for every little reader on your list.</span>
     </div>
 
     <!-- ══ FEATURED SERIES ══ -->
@@ -724,6 +736,10 @@
   <script src="assets/js/site-nav.js"></script>
   <script>
   (function () {
+    /* Holiday banner removes itself after its end date */
+    var hol = document.getElementById('holiday');
+    if (hol && new Date() >= new Date(hol.getAttribute('data-until') + 'T00:00:00')) hol.remove();
+
     /* Buttons shimmer once when they scroll into view */
     var btns = document.querySelectorAll('.btn-gold, .btn-outline-gold, .book-card-cta, .signup-btn');
     if ('IntersectionObserver' in window) {

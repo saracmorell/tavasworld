@@ -16,12 +16,13 @@ import os
 
 # ── The master navigation. Edit HERE and re-run to update every page. ──
 NAV_ITEMS = [
-    ('https://play.google.com/store/apps/details?id=com.shineon.journal', 'Tavas App',     '_blank', ''),
-    ('https://tavascompass.com',                                          'Tavas Compass', '',       ''),
-    ('books.html',                                                        'Library',       '',       ''),
-    ('favorites.html',                                                    'Favorites',     '',       ''),
-    ('friends.html',                                                      'Friends &amp; Family', '', ''),
-    ('about.html',                                                        'About',         '',       ''),
+    ('https://tavas.app',        'Tavas App',            '_blank', ''),
+    ('https://tavascompass.com', 'Tavas Compass',        '',       ''),
+    ('https://tavastales.com',   'Tavas Tales',          '_blank', ''),
+    ('books.html',               'Library',              '',       ''),
+    ('favorites.html',           'Favorites',            '',       ''),
+    ('friends.html',             'Friends &amp; Family', '',       ''),
+    ('about.html',               'About',                '',       ''),
 ]
 
 # ── The master footer. Edit HERE and re-run to update every page. ──
@@ -53,9 +54,8 @@ PAGES = [
     'index.html',
     'about.html',
     'books.html',
-    'connect.html',
-    'services.html',
-    'thankyou.html',
+    'favorites.html',
+    'friends.html',
     'terms.html',
     'privacy.html',
 ]
@@ -85,7 +85,7 @@ def build_header(indent='  '):
     for href, label, target, cls in NAV_ITEMS:
         attrs = f'href="{href}"'
         if target:
-            attrs += f' target="{target}"'
+            attrs += f' target="{target}" rel="noopener"'
         if cls:
             attrs += f' class="{cls}"'
         out.append(f'{i}    <a {attrs}>{label}</a>')
@@ -104,7 +104,7 @@ def build_footer(indent='  '):
     out.append(f'{i}    <div class="footer-top">')
     out.append(f'{i}      <div>')
     out.append(f'{i}        <a href="{LOGO_HREF}" class="footer-logo-wrap" aria-label="Tavas World home">')
-    out.append(f'{i}          <img src="{LOGO_IMG}" alt="" class="footer-logo-img">')
+    out.append(f'{i}          <img src="{LOGO_IMG}" alt="" class="footer-logo-img" loading="lazy" decoding="async">')
     out.append(f'{i}          <span class="footer-logo-text">{LOGO_TEXT}</span>')
     out.append(f'{i}        </a>')
     if FOOTER_TAGLINE:
