@@ -393,7 +393,8 @@
     .holiday { background: linear-gradient(90deg, rgba(246,207,106,0.10), rgba(236,138,69,0.14), rgba(246,207,106,0.10)); border-bottom: 0.5px solid var(--border); padding: 16px 24px; text-align: center; }
     .holiday-label { font-family: 'Montserrat', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-right: 12px; }
     .holiday-text { font-family: 'Playfair Display', serif; font-size: 1.02rem; color: var(--cream); }
-    @media (max-width: 768px) { .holiday-label { display: block; margin: 0 0 4px; } }
+    @media (max-width: 768px) { .holiday-label { display: inline; margin: 0 8px 0 0; } .holiday { padding: 10px 16px; } .holiday-text { font-size: 0.92rem; }
+      .page-hero { padding: 32px 20px 26px; } .page-hero p { font-size: 1rem; } .series-intro { margin-bottom: 24px; } .page-hero h1, .page-hero p, .series-intro, .holiday { text-wrap: balance; } }
 
     /* ══ BUTTONS — one sunset button for every action on this page ══ */
     .btn-gold, .btn-outline-gold, .book-card-cta, .signup-btn { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 28px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: none; border-radius: 999px; cursor: pointer; line-height: 1.3; text-align: center; max-width: 100%; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
@@ -487,8 +488,18 @@
     .signup-note { font-family: 'Montserrat', sans-serif; font-size: 0.75rem; color: var(--cream-low); margin: 16px 0 0; letter-spacing: 0.03em; }
     .signup-note.ok { color: var(--gold); }
     .nowrap { white-space: nowrap; }
-    .hp, .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .hp, .visually-hidden { position: absolute !important; left: 0; top: 0; margin: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .cform, .signup-form { position: relative; }
     .book-card-price { font-family: 'Montserrat', sans-serif; font-size: 0.88rem; font-weight: 600; color: var(--gold); margin-top: auto; }
+
+    /* ══ SHELF TABS ══ */
+    .shelf-tabs { position: sticky; top: 68px; z-index: 50; display: flex; justify-content: center; gap: 8px; padding: 12px 16px; background: rgba(17,11,4,0.92); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 0.5px solid var(--border); overflow-x: auto; scrollbar-width: none; }
+    .shelf-tabs::-webkit-scrollbar { display: none; }
+    .shelf-tabs a { flex: 0 0 auto; padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(212,168,83,0.35); font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cream); text-decoration: none; white-space: nowrap; transition: background 0.25s, color 0.25s, border-color 0.25s; }
+    .shelf-tabs a:hover, .shelf-tabs a.active { background: linear-gradient(90deg, #F6CF6A, #EC8A45); border-color: transparent; color: var(--choc-deep); }
+    .shelf-target { scroll-margin-top: 130px; }
+    .signup-alt { font-family: 'Playfair Display', serif; font-size: 0.95rem; color: var(--cream-mid); margin: 18px 0 0; }
+    .signup-alt a { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,168,83,0.45); padding-bottom: 2px; margin-left: 6px; white-space: nowrap; }
 
     /* ══ MOBILE ══ */
     @media (max-width: 768px) {
@@ -506,8 +517,31 @@
       .signup-form { flex-direction: column; }
       .signup-btn { width: 100%; }
     }
-    @media (max-width: 480px) {
-      .books-grid, .books-grid.single, .series-grid { grid-template-columns: 1fr; }
+    @media (max-width: 768px) {
+      /* Phones and small tablets: each series is a shelf you swipe sideways. The next cover peeks in at the edge. */
+      .books-grid, .books-grid.single, .series-grid { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+        margin: 0 -20px; padding: 4px 20px 10px; scroll-padding: 0 20px; justify-content: flex-start; }
+      .books-grid::-webkit-scrollbar, .series-grid::-webkit-scrollbar { display: none; }
+      .books-grid > *, .series-grid > * { flex: 0 0 42%; max-width: 200px; scroll-snap-align: start; }
+      .books-grid.single { justify-content: center; }
+      .book-card:hover { transform: none; }
+      .book-card { padding: 12px 10px 14px; }
+      .book-card img, .coming-cover { height: 150px; margin-bottom: 10px; }
+      .series-card img { height: auto; margin-bottom: 10px; }
+      .book-card-eyebrow { font-size: 0.56rem; letter-spacing: 0.1em; margin-bottom: 4px; }
+      .book-card-title, .series-title { font-size: 0.86rem; }
+      .book-card-sub { font-size: 0.8rem; }
+      .book-card-note { font-size: 0.64rem; }
+      .book-card > :nth-last-child(2) { margin-bottom: 10px; }
+      .book-card-cta { padding: 8px 10px; font-size: 0.56rem; letter-spacing: 0.05em; }
+      .coming-cover strong { font-size: 1rem; }
+      .coming-pill { padding: 7px 12px; font-size: 0.56rem; }
+      .section { padding: 36px 20px; }
+      .series-intro { margin-bottom: 18px; }
+      .book-group-note { margin-bottom: 14px; }
+      .series-more { font-size: 0.95rem; margin-top: 18px; }
+      .shelf-tabs { justify-content: flex-start; padding: 10px 16px; }
+      .shelf-tabs a { padding: 7px 14px; font-size: 0.64rem; }
     }
   </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
@@ -538,25 +572,28 @@
     <div class="page-hero">
       <div class="sec-label">Tavas Library</div>
       <h1>Children's Books by Sara C. Morell</h1>
-      <p>Picture books that build character and coloring books that teach real-world jobs.</p>
+      <p>Stories and coloring books for young readers.</p>
     </div>
 
     <!-- ══ HOLIDAY GIFTING ══ -->
     <div class="holiday" id="holiday" data-until="2026-12-26">
       <span class="holiday-label">Holiday Gifting</span>
-      <span class="holiday-text">Gifts that last: stories and coloring books for every little reader on your list.</span>
+      <span class="holiday-text">Gifts for every little reader.</span>
     </div>
 
+    <!-- ══ SHELF TABS (jump to a series) ══ -->
+    <nav class="shelf-tabs" aria-label="Jump to a series">
+      <a href="#raspen-sylas">Raspen &amp; Sylas</a>
+      <a href="#color-learn">Color &amp; Learn</a>
+      <a href="#activity">Coloring</a>
+      <a href="#teens">Teens</a>
+    </nav>
+
     <!-- ══ FEATURED SERIES ══ -->
-    <section class="section">
+    <section class="section shelf-target" id="raspen-sylas">
       <div class="section-inner">
-        <div class="sec-label">The Series</div>
         <h2 class="sec-title">The Adventures of <span class="nowrap">Raspen &amp; Sylas</span></h2>
-        <p class="series-intro">
-          Raspen the rabbit and Sylas the squirrel are two unlikely friends. Their adventures share the life lessons
-          Sara and her brother learned growing up side by side: friendship, kindness, courage, and doing what's right.
-          The series is written for ages 2 to 6.
-        </p>
+        <p class="series-intro">Life lessons in every book. Ages 2 to 6.</p>
 
         <div class="series-grid">
           <a href="https://www.amazon.com/Adventures-Raspen-Sylas-Tale-Friendship-ebook/dp/B0DS6G8KZN" target="_blank" rel="noopener" class="book-card series-card">
@@ -598,7 +635,7 @@
             <span class="book-card-cta">View on Amazon</span>
           </a>
         </div>
-        <p class="series-more">Book 7 is in the works. Have a lesson you'd love Raspen &amp; Sylas to explore?<a href="mailto:support@tavasworld.com?subject=Raspen%20%26%20Sylas%20lesson%20idea">Suggest a lesson &rarr;</a></p>
+        <p class="series-more">Book 7 is in the works. Have a lesson you'd love Raspen &amp; Sylas to explore?<a href="contact.html?topic=lesson#contact-form">Suggest a lesson &rarr;</a></p>
       </div>
     </section>
 
@@ -609,11 +646,10 @@
       <div class="section-inner">
         <div class="sec-label">The Collection</div>
         <h2 class="sec-title">Coloring Books &amp; More</h2>
-        <div class="sec-sub">Every book is designed to spark curiosity, build confidence, and create meaningful moments between children and the adults who guide them.</div>
 
-        <div class="book-group">
+        <div class="book-group shelf-target" id="color-learn">
           <h3 class="book-group-label">Color &amp; Learn · Ages 3 to 6</h3>
-          <p class="book-group-note">Construction, mechanic, and HVAC coloring books that teach kids real jobs, tools, and machines.</p>
+          <p class="book-group-note">Real jobs, tools, and machines.</p>
           <div class="books-grid">
             <a href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" class="book-card">
               <img src="assets/img/web/buildit.webp" alt="BUILD IT! A Construction Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
@@ -639,11 +675,11 @@
               <div class="book-card-sub">Electrician</div>
             </div>
           </div>
-          <p class="series-more">More careers are on the way. What job should kids color next?<a href="mailto:support@tavasworld.com?subject=Color%20%26%20Learn%20job%20idea">Suggest a job &rarr;</a></p>
+          <p class="series-more">More careers are on the way. What job should kids color next?<a href="contact.html?topic=job#contact-form">Suggest a job &rarr;</a></p>
         </div>
-        <div class="book-group">
+        <div class="book-group shelf-target" id="activity">
           <h3 class="book-group-label">Coloring &amp; Activity Books</h3>
-          <p class="book-group-note">Coloring books full of dinosaurs, big machines, and sunny summer days.</p>
+          <p class="book-group-note">Dinosaurs, big machines, and summer fun.</p>
           <div class="books-grid">
             <a href="https://www.amazon.com/Dinosaurs-Action-Coloring-Adventures-Morell/dp/B0DVLNJSN5" target="_blank" class="book-card">
               <img src="assets/img/web/dinosaur-action.webp" alt="Dinosaurs in Action &amp; Coloring Adventures, cover" width="159" height="200" loading="lazy" decoding="async">
@@ -667,9 +703,9 @@
             </a>
           </div>
         </div>
-        <div class="book-group">
+        <div class="book-group shelf-target" id="teens">
           <h3 class="book-group-label">For Teens</h3>
-          <p class="book-group-note">A daily gratitude journal for teens, with prompts that build a positive mindset.</p>
+          <p class="book-group-note">Daily gratitude prompts for teens.</p>
           <div class="books-grid single">
             <a href="https://www.amazon.com/Shine-Daily-Gratitude-Journal-Teens/dp/B0DVT4RCGK" target="_blank" class="book-card">
               <img src="assets/img/web/shineon-wave.webp" alt="Shine On: Daily Gratitude Journal for Teens, cover" width="159" height="200" loading="lazy" decoding="async">
@@ -679,32 +715,23 @@
             </a>
           </div>
         </div>
-
-        <!-- Author Follow Callout -->
-        <div class="author-follow">
-          <div class="sec-label">Stay in the Story</div>
-          <p>Follow Sara C. Morell on Amazon to hear first when each new book is released.</p>
-          <a href="https://www.amazon.com/stores/Sara-C-Morell/author/B0DVC9X3VJ" target="_blank" rel="noopener" class="btn-outline-gold">Follow on Amazon</a>
-        </div>
       </div>
     </section>
 
     <!-- ══ NEW BOOK ALERTS ══ -->
-    <section class="signup" id="book-alerts" hidden>
+    <section class="signup" id="book-alerts">
       <div class="signup-inner">
         <div class="sec-label">New Book Alerts</div>
         <h2>Be the First to Know</h2>
-        <p class="signup-lead">Get a short email when a new Raspen &amp; Sylas adventure or Color &amp; Learn book is released. For parents, grandparents, and teachers.</p>
-        <form class="signup-form" id="alertForm" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-          <input type="hidden" name="subject" value="New book alert signup from tavasworld.com">
-          <input type="hidden" name="from_name" value="Tavas World Library">
-          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="signup-lead">Get one short email when a new book is released.</p>
+        <form class="signup-form" id="alertForm" action="https://dskagwvafmwbsbwehocd.supabase.co/functions/v1/tavasworld-forms" method="POST">
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label for="alertEmail" class="visually-hidden">Email address</label>
           <input type="email" id="alertEmail" name="email" placeholder="Your email address" required autocomplete="email">
           <button type="submit" class="signup-btn">Notify Me</button>
         </form>
-        <p class="signup-note" id="alertStatus" role="status">Only new-book news. Ask to be removed anytime.</p>
+        <p class="signup-note" id="alertStatus" role="status">Only new-book news. Unsubscribe anytime.</p>
+        <p class="signup-alt">Prefer Amazon? <a href="https://www.amazon.com/stores/Sara-C-Morell/author/B0DVC9X3VJ" target="_blank" rel="noopener">Follow Sara C. Morell &rarr;</a></p>
       </div>
     </section>
   </main>
@@ -766,17 +793,30 @@
       window.gtag('event', 'amazon_click', { book_title: (t ? t.textContent : a.textContent).trim(), link_url: a.href });
     });
 
+    /* Highlight the shelf tab for the section on screen */
+    var tabs = document.querySelectorAll('.shelf-tabs a');
+    if ('IntersectionObserver' in window && tabs.length) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (!e.isIntersecting) return;
+          tabs.forEach(function (t) { var on = t.getAttribute('href') === '#' + e.target.id; t.classList.toggle('active', on);
+            if (on && t.parentNode.scrollWidth > t.parentNode.clientWidth) t.parentNode.scrollTo({ left: t.offsetLeft - 16, behavior: 'smooth' }); });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      document.querySelectorAll('.shelf-target').forEach(function (el) { io.observe(el); });
+    }
+
     /* New book alerts form: submit without leaving the page */
     var form = document.getElementById('alertForm'), status = document.getElementById('alertStatus');
     if (form) form.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var btn = form.querySelector('button'); btn.disabled = true;
-      fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(form) })
+      fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ form: 'alerts', email: form.email.value, website: form.website.value }) })
         .then(function (r) { return r.json(); })
         .then(function (d) {
-          if (d.success) { form.reset(); status.textContent = "You're on the list. Thank you!"; status.classList.add('ok');
+          if (d.success) { form.reset(); status.textContent = "You're on the list. Check your inbox for a welcome email."; status.classList.add('ok');
             if (typeof window.gtag === 'function') window.gtag('event', 'book_alert_signup'); }
-          else { status.textContent = 'Something went wrong. Please try again.'; }
+          else { status.textContent = d.error || 'Something went wrong. Please try again.'; }
         })
         .catch(function () { status.textContent = 'Something went wrong. Please try again.'; })
         .then(function () { btn.disabled = false; });

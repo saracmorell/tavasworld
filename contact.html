@@ -72,6 +72,26 @@
     .also a { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,168,83,0.45); padding-bottom: 2px; margin: 0 10px; white-space: nowrap; }
     .also a:hover, .also a:focus-visible { color: var(--gold-light); border-color: var(--gold-light); }
 
+
+    /* ══ CONTACT FORM ══ */
+    .form-wrap { max-width: 640px; margin: 0 auto; text-align: left; }
+    .cform { display: grid; gap: 16px; }
+    .cform .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .cform label { display: block; font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 7px; }
+    .cform input, .cform select, .cform textarea { width: 100%; padding: 13px 18px; border-radius: 12px; background: rgba(245,236,215,0.06); border: 1px solid rgba(212,168,83,0.35); color: var(--cream); font-family: 'Montserrat', sans-serif; font-size: 0.92rem; outline: none; }
+    .cform select option { background: var(--choc); color: var(--cream); }
+    .cform textarea { min-height: 150px; resize: vertical; line-height: 1.6; }
+    .cform input::placeholder, .cform textarea::placeholder { color: var(--cream-low); }
+    .cform input:focus, .cform select:focus, .cform textarea:focus { border-color: var(--gold); }
+    .cform .actions { text-align: center; margin-top: 6px; }
+    .cform button.btn-sunset { border: none; cursor: pointer; }
+    .cform button.btn-sunset:disabled { opacity: 0.6; cursor: wait; }
+    .form-note { font-family: 'Montserrat', sans-serif; font-size: 0.78rem; color: var(--cream-mid); text-align: center; margin-top: 14px; }
+    .form-note.ok { color: var(--gold); }
+    .hp, .visually-hidden { position: absolute !important; left: 0; top: 0; margin: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .cform, .signup-form { position: relative; }
+    @media (max-width: 600px) { .cform .row2 { grid-template-columns: 1fr; } }
+
     @media (max-width: 768px) {
       .page-hero { padding: 40px 20px 34px; }
       .section { padding: 44px 20px; }
@@ -115,25 +135,56 @@
             <div class="contact-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
             <h2>Partnerships</h2>
             <p>Interested in collaborating with Tavas World on books, apps, or content? Let's talk.</p>
-            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Partnership%20inquiry">Email Us</a>
+            <a class="btn-sunset" href="#contact-form" data-topic="partnership">Send a Message</a>
           </div>
           <div class="contact-card">
             <div class="contact-icon"><i class="bi bi-phone" aria-hidden="true"></i></div>
             <h2>App Support</h2>
             <p>Questions about Tavas App, Tavas Compass, or Tavas Tales? We're here to help with your account and subscription.</p>
-            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Tavas%20World%20Support">Get Support</a>
+            <a class="btn-sunset" href="#contact-form" data-topic="support">Get Support</a>
           </div>
           <div class="contact-card">
             <div class="contact-icon"><i class="bi bi-book" aria-hidden="true"></i></div>
             <h2>Book Ideas</h2>
             <p>Suggest a lesson for Raspen &amp; Sylas or a job for the next Color &amp; Learn coloring book.</p>
-            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Book%20idea">Share an Idea</a>
+            <a class="btn-sunset" href="#contact-form" data-topic="lesson">Share an Idea</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt">
+
+    <section class="section section-alt" id="contact-form">
+      <div class="section-inner">
+        <div class="sec-label">Send a Message</div>
+        <h2 class="sec-title">We'd Love to Hear From You</h2>
+        <p class="sec-sub">Fill out the form and we'll reply by email.</p>
+        <div class="form-wrap">
+          <form class="cform" id="contactForm" action="https://dskagwvafmwbsbwehocd.supabase.co/functions/v1/tavasworld-forms" method="POST">
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="row2">
+              <div><label for="cfName">Name</label><input type="text" id="cfName" name="name" required autocomplete="name" placeholder="Your name"></div>
+              <div><label for="cfEmail">Email</label><input type="email" id="cfEmail" name="email" required autocomplete="email" placeholder="you@example.com"></div>
+            </div>
+            <div>
+              <label for="cfTopic">Topic</label>
+              <select id="cfTopic" name="topic" required>
+                <option value="Partnership">Partnership</option>
+                <option value="App support">App support (Tavas App, Compass, or Tales)</option>
+                <option value="Raspen &amp; Sylas lesson idea">Book idea: a Raspen &amp; Sylas lesson</option>
+                <option value="Color &amp; Learn job idea">Book idea: a Color &amp; Learn job</option>
+                <option value="Something else">Something else</option>
+              </select>
+            </div>
+            <div><label for="cfMessage">Message</label><textarea id="cfMessage" name="message" required placeholder="How can we help?"></textarea></div>
+            <div class="actions"><button type="submit" class="btn-sunset">Send Message</button></div>
+          </form>
+          <p class="form-note" id="cfStatus" role="status">Please don't include sensitive information like account numbers.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="section-inner">
         <div class="sec-label">Follow Along</div>
         <h2 class="sec-title">Follow Tavas World</h2>
@@ -186,5 +237,31 @@
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/js/site-nav.js"></script>
+  <script>
+  (function () {
+    var form = document.getElementById('contactForm'), topic = document.getElementById('cfTopic'),
+        status = document.getElementById('cfStatus');
+    var map = { partnership: 'Partnership', support: 'App support', lesson: 'Raspen & Sylas lesson idea', job: 'Color & Learn job idea' };
+    function pick(key) { if (map[key]) topic.value = map[key]; }
+    var q = new URLSearchParams(location.search).get('topic'); if (q) pick(q);
+    document.querySelectorAll('[data-topic]').forEach(function (a) {
+      a.addEventListener('click', function () { pick(a.getAttribute('data-topic')); setTimeout(function () { document.getElementById('cfName').focus({ preventScroll: true }); }, 400); });
+    });
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var btn = form.querySelector('button'); btn.disabled = true; status.classList.remove('ok');
+      status.textContent = 'Sending...';
+      fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ form: 'contact', name: document.getElementById('cfName').value, email: document.getElementById('cfEmail').value, topic: topic.value, message: document.getElementById('cfMessage').value, website: form.website.value }) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) {
+          if (d.success) { form.reset(); status.textContent = "Thank you! Your message was sent. Check your inbox for a confirmation."; status.classList.add('ok'); }
+          else { status.textContent = d.error || 'Something went wrong. Please try again, or email support@tavasworld.com.'; }
+        })
+        .catch(function () { status.textContent = 'Something went wrong. Please try again, or email support@tavasworld.com.'; })
+        .then(function () { btn.disabled = false; });
+    });
+  })();
+  </script>
 </body>
 </html>
