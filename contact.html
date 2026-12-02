@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <meta charset="UTF-8">
+  <link rel="canonical" href="https://www.tavasworld.com/contact.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Tavas World</title>
+  <meta name="description" content="Contact Tavas World for partnerships, app support, and book ideas. Follow Tavas World on Facebook, Instagram, TikTok, YouTube, X, and LinkedIn.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.tavasworld.com/contact.html">
+  <meta property="og:title" content="Contact Tavas World">
+  <meta property="og:description" content="Partnerships, app support, and book ideas.">
+  <meta property="og:image" content="https://www.tavasworld.com/assets/img/tavasworld-share-tw.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Libre+Baskerville:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --choc:       #1C1208;
+      --choc-dark:  #140E06;
+      --choc-deep:  #0F0A04;
+      --gold:       #D4A853;
+      --gold-light: #E8C070;
+      --gold-dim:   rgba(212,168,83,0.55);
+      --cream:      #F5ECD7;
+      --cream-mid:  rgba(245,236,215,0.75);
+      --cream-low:  rgba(245,236,215,0.60);
+      --border:     rgba(212,168,83,0.14);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Playfair Display', Georgia, serif; background-color: var(--choc); color: var(--cream); overflow-x: hidden; }
+
+    /* ══ HERO ══ */
+    .page-hero { margin-top: 68px; padding: 48px 32px 40px; background: radial-gradient(ellipse at 50% 0%, #2A1A08 0%, #1C1208 70%, #110B04 100%); text-align: center; border-bottom: 0.5px solid var(--border); }
+    .sec-label { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .page-hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(2rem, 3.8vw, 2.9rem); font-weight: 700; color: var(--cream); margin: 0 0 12px; line-height: 1.2; }
+    .page-hero p { font-family: 'Playfair Display', serif; font-size: 1.08rem; color: var(--cream-mid); max-width: 760px; margin: 0 auto; line-height: 1.7; }
+
+    /* ══ SECTIONS ══ */
+    .section { padding: 56px 32px; }
+    .section-alt { background: var(--choc-dark); border-top: 0.5px solid var(--border); }
+    .section-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+    .sec-title { font-family: 'Libre Baskerville', serif; font-size: clamp(1.3rem, 2.2vw, 1.65rem); font-weight: 700; color: var(--cream); margin: 0 0 12px; line-height: 1.25; }
+    .sec-sub { font-family: 'Playfair Display', serif; font-size: 1.02rem; color: var(--cream-mid); max-width: 580px; margin: 0 auto 30px; line-height: 1.7; }
+
+    /* ══ CONTACT CARDS ══ */
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); justify-content: center; gap: 24px; }
+    .contact-card { background: rgba(212,168,83,0.04); border: 0.5px solid var(--border); border-radius: 14px; padding: 30px 26px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .contact-icon { width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(212,168,83,0.1); border: 1px solid rgba(212,168,83,0.35); color: var(--gold); font-size: 1.3rem; margin-bottom: 16px; }
+    .contact-card h2 { font-family: 'Libre Baskerville', serif; font-size: 1.12rem; font-weight: 700; color: var(--cream); margin: 0 0 10px; line-height: 1.3; }
+    .contact-card p { font-family: 'Playfair Display', serif; font-size: 0.98rem; color: var(--cream-mid); line-height: 1.7; margin: 0 0 22px; }
+
+    /* ══ SUNSET BUTTON (same as the Library page) ══ */
+    .btn-sunset { position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin-top: auto; padding: 13px 24px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
+    .btn-sunset::after { content: "\2192"; display: inline-block; transition: transform 0.3s ease; }
+    .btn-sunset:hover, .btn-sunset:focus-visible { background-position: 100% 0; color: var(--choc-deep); text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(236,138,69,0.38); }
+    .btn-sunset:hover::after, .btn-sunset:focus-visible::after { transform: translateX(4px); }
+
+    /* ══ SOCIAL ══ */
+    .social-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+    .social-link { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 108px; text-decoration: none; color: var(--cream-mid); font-family: 'Montserrat', sans-serif; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; transition: color 0.2s; }
+    .social-link span.ic { width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; color: var(--gold); border: 1px solid rgba(212,168,83,0.4); background: rgba(212,168,83,0.06); transition: background 0.3s, color 0.3s, transform 0.25s, border-color 0.3s; }
+    .social-link:hover, .social-link:focus-visible { color: var(--gold-light); text-decoration: none; }
+    .social-link:hover span.ic, .social-link:focus-visible span.ic { background: linear-gradient(90deg, #F6CF6A, #EC8A45); color: var(--choc-deep); border-color: transparent; transform: translateY(-3px); }
+    .also { margin-top: 40px; font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--cream-mid); line-height: 1.9; }
+    .also a { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,168,83,0.45); padding-bottom: 2px; margin: 0 10px; white-space: nowrap; }
+    .also a:hover, .also a:focus-visible { color: var(--gold-light); border-color: var(--gold-light); }
+
+    @media (max-width: 768px) {
+      .page-hero { padding: 40px 20px 34px; }
+      .section { padding: 44px 20px; }
+      .social-link { width: 92px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .btn-sunset, .social-link span.ic { transition: none; } }
+  </style>
+  <link href="assets/css/site-nav.css" rel="stylesheet">
+</head>
+<body>
+  <header id="header">
+    <a href="index.html" class="header-logo-wrap">
+      <img src="assets/img/web/tw-logo-sunset.webp" alt="Tavas World" class="header-logo-img">
+      <span class="header-logo-text">TAVAS <span>WORLD</span></span>
+    </a>
+    <nav id="navbar">
+      <a href="https://tavas.app" target="_blank" rel="noopener">Tavas App</a>
+      <a href="https://tavascompass.com">Tavas Compass</a>
+      <a href="https://tavastales.com" target="_blank" rel="noopener">Tavas Tales</a>
+      <a href="books.html">Library</a>
+      <a href="favorites.html">Favorites</a>
+      <a href="friends.html">Friends &amp; Family</a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="mobile-nav-toggle" id="mobileToggle" aria-label="Toggle navigation">
+      <i class="bi bi-list"></i>
+    </button>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="sec-label">Contact</div>
+      <h1>Get in Touch</h1>
+      <p>Partnerships, app support, and book ideas. We read every message.</p>
+    </div>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="bi bi-briefcase" aria-hidden="true"></i></div>
+            <h2>Partnerships</h2>
+            <p>Interested in collaborating with Tavas World on books, apps, or content? Let's talk.</p>
+            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Partnership%20inquiry">Email Us</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="bi bi-phone" aria-hidden="true"></i></div>
+            <h2>App Support</h2>
+            <p>Questions about Tavas App, Tavas Compass, or Tavas Tales? We're here to help with your account and subscription.</p>
+            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Tavas%20World%20Support">Get Support</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="bi bi-book" aria-hidden="true"></i></div>
+            <h2>Book Ideas</h2>
+            <p>Suggest a lesson for Raspen &amp; Sylas or a job for the next Color &amp; Learn coloring book.</p>
+            <a class="btn-sunset" href="mailto:support@tavasworld.com?subject=Book%20idea">Share an Idea</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="section-inner">
+        <div class="sec-label">Follow Along</div>
+        <h2 class="sec-title">Follow Tavas World</h2>
+        <p class="sec-sub">New books, app updates, and behind-the-scenes stories.</p>
+        <div class="social-row">
+          <a class="social-link" href="https://www.facebook.com/TavasWorldHQ" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-facebook" aria-hidden="true"></i></span>Facebook</a>
+          <a class="social-link" href="https://www.instagram.com/tavasworld/" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-instagram" aria-hidden="true"></i></span>Instagram</a>
+          <a class="social-link" href="https://www.tiktok.com/@tavasworldhq" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-tiktok" aria-hidden="true"></i></span>TikTok</a>
+          <a class="social-link" href="https://www.youtube.com/@TavasWorldHQ" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-youtube" aria-hidden="true"></i></span>YouTube</a>
+          <a class="social-link" href="https://x.com/TavasWorldLLC" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-twitter-x" aria-hidden="true"></i></span>X</a>
+          <a class="social-link" href="https://www.linkedin.com/company/109286368/" target="_blank" rel="noopener"><span class="ic"><i class="bi bi-linkedin" aria-hidden="true"></i></span>LinkedIn</a>
+        </div>
+        <p class="also">Follow Sara C. Morell, author:
+          <a href="https://www.facebook.com/AuthorSaraCMorell/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.amazon.com/stores/Sara-C-Morell/author/B0DVC9X3VJ" target="_blank" rel="noopener">Amazon</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="footer-logo-wrap" aria-label="Tavas World home">
+            <img src="assets/img/web/tw-logo-sunset.webp" alt="" class="footer-logo-img" loading="lazy" decoding="async">
+            <span class="footer-logo-text">TAVAS <span>WORLD</span></span>
+          </a>
+          <p class="footer-tagline">Navigating life with intention.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <nav class="footer-utility" aria-label="Support and legal">
+          <a href="contact.html">Contact</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 Tavas World LLC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/site-nav.js"></script>
+</body>
+</html>
