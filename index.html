@@ -33,8 +33,8 @@
 --gold-dim: rgba(212,168,83,0.55);
 --gold-faint: rgba(212,168,83,0.08);
 --cream: #F5ECD7;
---cream-mid: rgba(245,236,215,0.75);
---cream-low: rgba(245,236,215,0.50);
+--cream-mid: #EFE4CC; /* solid warm cream, no gray (Sara, 2026-12-02) */
+--cream-low: #E3D3B0; /* solid champagne, no gray */
 --border: rgba(212,168,83,0.12);
 }
 *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -53,6 +53,9 @@ img, svg, video { max-width: 100%; }
 @keyframes breathe { 0%,100% { filter: drop-shadow(0 0 30px rgba(212,168,83,0.15)); transform: scale(1); } 50% { filter: drop-shadow(0 0 60px rgba(212,168,83,0.35)); transform: scale(1.04); } }
 .hero h1 { font-family: 'Libre Baskerville', serif; font-size: clamp(1.95rem, 4.2vw, 3.05rem); font-weight: 700; color: var(--cream); line-height: 1.12; letter-spacing: -0.01em; margin-bottom: 20px; animation: riseIn 1.2s ease 0.2s both; }
 .hero-wordmark { font-family: 'Jost', 'Montserrat', sans-serif; font-size: clamp(1.1rem, 1.7vw, 1.4rem); font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--cream); margin: 0 0 20px; line-height: 1.2; animation: riseIn 1.15s ease 0.16s both; }
+    /* Brand name is the hero (Sara, 2026-12-02): big TAVAS WORLD in Jost, tagline under it */
+    .hero h1.hero-wordmark { font-family: 'Jost', 'Montserrat', sans-serif; font-size: clamp(2.1rem, 7.4vw, 4.6rem); font-weight: 600; letter-spacing: 0.2em; padding-left: 0.2em; line-height: 1.05; margin: 0 0 16px; color: var(--cream); }
+    .hero-tagline { font-family: 'Libre Baskerville', serif; font-size: clamp(1.15rem, 2.3vw, 1.6rem); font-weight: 400; font-style: italic; color: var(--cream); margin: 0 0 18px; line-height: 1.3; animation: riseIn 1.2s ease 0.24s both; }
     .hero-wordmark span { color: var(--gold); background: linear-gradient(90deg, #F6CF6A, #EC8A45 50%, #D0566A); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
     .hero-brand-line { font-family: 'Playfair Display', serif; font-size: clamp(1.15rem, 2.4vw, 1.55rem); color: var(--cream); max-width: 720px; margin: 0 auto 30px; line-height: 1.6; animation: riseIn 1.2s ease 0.36s both; }
 .hero-brand-line em { color: var(--gold); font-style: italic; }
@@ -164,7 +167,7 @@ img, svg, video { max-width: 100%; }
 .way-card { padding: 32px 24px; }
 .hero { padding: 96px 24px 64px; }
 .hero h1 { font-size: clamp(1.6rem, 7.2vw, 2rem); }
-      .hero-wordmark { letter-spacing: 0.2em; margin-bottom: 16px; }
+      .hero h1.hero-wordmark { letter-spacing: 0.14em; padding-left: 0.14em; margin-bottom: 12px; }
       .hero-brand-line { font-size: 1.0625rem; }
 .hero-sun { width: 96px; height: 96px; margin-bottom: 20px; }
 .hero-btns { flex-direction: column; align-items: stretch; max-width: 320px; margin: 0 auto; }
@@ -212,12 +215,9 @@ img, svg, video { max-width: 100%; }
 @keyframes drawPath { to { stroke-dashoffset: 0; } }
 @keyframes sunRise { to { transform: scale(1); opacity: 1; } }
 @keyframes sunGlow { 0%,100% { filter: drop-shadow(0 0 0 rgba(236,138,69,0)); } 50% { filter: drop-shadow(0 0 10px rgba(236,138,69,.55)); } }
-/* Sun effects (Sara, 2026-12-02): warm halo, and a glossy highlight on the sun that catches the light and sparkles */
-.hero-logo .tw-halo { transform-box: fill-box; transform-origin: center; opacity: 0; animation: haloIn .9s ease 1.85s forwards, haloBreathe 5s ease-in-out 2.75s infinite; }
-.hero-logo .tw-sparkle { transform-box: fill-box; transform-origin: center; opacity: 0; filter: drop-shadow(0 0 3px rgba(255,248,230,.95)); animation: sparkle 6s ease-out 2.2s infinite; }
-.hero-logo .tw-glint { transform-box: fill-box; transform-origin: center; opacity: 0; animation: glintIn .5s ease 2.1s forwards, glintFlare 6s ease-out 2.2s infinite; }
-@keyframes haloIn { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
-@keyframes haloBreathe { 0%,100% { opacity: .85; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+/* Logo effects (Sara, 2026-12-02): a sunset shimmer runs across the TW, then the glossy spot on the sun sparkles. No glow around the sun. */
+.hero-logo .tw-sparkle { transform-box: fill-box; transform-origin: center; opacity: 0; filter: drop-shadow(0 0 3px rgba(255,248,230,.95)); animation: sparkle 6s ease-out 2.85s infinite; }
+.hero-logo .tw-glint { transform-box: fill-box; transform-origin: center; opacity: 0; animation: glintIn .5s ease 2.1s forwards, glintFlare 6s ease-out 2.85s infinite; }
 @keyframes sparkle { 0% { opacity: 0; transform: scale(.3); } 5% { opacity: .95; transform: scale(1); } 12% { opacity: 0; transform: scale(.5); } 100% { opacity: 0; transform: scale(.3); } }
 @keyframes glintIn { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
 @keyframes glintFlare { 0% { opacity: .8; transform: scale(1); } 5% { opacity: 1; transform: scale(1.5); } 14% { opacity: .8; transform: scale(1); } 100% { opacity: .8; transform: scale(1); } }
@@ -262,13 +262,16 @@ img, svg, video { max-width: 100%; }
   .hero-intro { font-size: 1rem; line-height: 1.6; margin-bottom: 28px; }
 }
 @media (max-width: 768px) { .hero-logo { width: 120px; height: 120px; } .hero { padding: 104px 20px 56px; } }
-@media (prefers-reduced-motion: reduce) { .hero-glow { animation: none; } .hero-logo .tw-path { animation: none; stroke-dashoffset: 0; } .hero-logo .tw-sun { animation: none; transform: none; opacity: 1; } .hero-logo .tw-halo, .hero-logo .tw-glint { animation: none; opacity: 1; } .hero-logo .tw-sparkle { animation: none; opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hero-glow { animation: none; } .hero-logo .tw-path { animation: none; stroke-dashoffset: 0; } .hero-logo .tw-sun { animation: none; transform: none; opacity: 1; } .hero-logo .tw-glint { animation: none; opacity: 1; } .hero-logo .tw-sweep { display: none; } .hero-logo .tw-sparkle { animation: none; opacity: 0; } }
     /* ══ SUNSET BUTTONS (same as Library & Contact) ══ */
     .btn-primary-gold, .btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(90deg, #F6CF6A, #EC8A45, #E07A3C); background-size: 170% 100%; background-position: 0% 0; color: var(--choc-deep); border: none; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; border-radius: 999px; box-shadow: 0 4px 14px rgba(236,138,69,0.18); transition: background-position 0.45s ease, box-shadow 0.35s ease, transform 0.25s ease; }
     .btn-primary-gold:hover, .btn-primary-gold:focus-visible, .btn-ghost:hover, .btn-ghost:focus-visible { background-position: 100% 0; color: var(--choc-deep); text-decoration: none; transform: translateY(-2px); box-shadow: 0 10px 26px rgba(236,138,69,0.38); border: none; }
     .btn-primary-gold::after, .btn-ghost::after { content: "\2192"; display: inline-block; transition: transform 0.3s ease; }
     .btn-primary-gold:hover::after, .btn-primary-gold:focus-visible::after, .btn-ghost:hover::after, .btn-ghost:focus-visible::after { transform: translateX(4px); }
     @media (prefers-reduced-motion: reduce) { .btn-primary-gold, .btn-ghost { transition: none; } }
+
+/* Eyebrow moved under TAVAS WORLD as its tagline (Sara, 2026-12-02) */
+.hero-eyebrow.hero-eyebrow-below { margin: 4px auto 22px; }
 </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 <script type="application/ld+json">
@@ -330,22 +333,25 @@ img, svg, video { max-width: 100%; }
     <section class="hero">
       <div class="hero-bg"></div>
       <div class="hero-glow" aria-hidden="true"></div>
-      <p class="hero-eyebrow shimmer">Inspired by Freedom &middot; Navigating Life with Intention</p>
       <svg class="hero-logo" viewBox="0 0 200 200" role="img" aria-label="Tavas World logo">
         <defs>
           <linearGradient id="twg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF6A"/><stop offset=".55" stop-color="#EC8A45"/><stop offset="1" stop-color="#D0566A"/></linearGradient>
-          <radialGradient id="twHalo"><stop offset=".35" stop-color="#F6CF6A" stop-opacity=".55"/><stop offset=".6" stop-color="#EC8A45" stop-opacity=".18"/><stop offset="1" stop-color="#EC8A45" stop-opacity="0"/></radialGradient>
+          <linearGradient id="twSweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="70" y2="0">
+            <stop offset="0" stop-color="#FFF4CF" stop-opacity="0"/><stop offset=".35" stop-color="#F6CF6A" stop-opacity=".9"/><stop offset=".5" stop-color="#FFF8E6" stop-opacity="1"/><stop offset=".65" stop-color="#F6CF6A" stop-opacity=".9"/><stop offset="1" stop-color="#FFF4CF" stop-opacity="0"/>
+            <animateTransform attributeName="gradientTransform" type="translate" values="-90 0;220 0;220 0" keyTimes="0;.16;1" dur="6s" begin="1.9s" repeatCount="indefinite"/>
+          </linearGradient>
           <radialGradient id="twGlint"><stop offset="0" stop-color="#FFFBEF" stop-opacity=".95"/><stop offset=".45" stop-color="#FFF1C9" stop-opacity=".55"/><stop offset="1" stop-color="#FFF1C9" stop-opacity="0"/></radialGradient>
         </defs>
         <g transform="translate(-2,8)">
           <path class="tw-path" d="M18 56 H100 M59 56 V152 L88 96 L117 152 L144 78" fill="none" stroke="url(#twg)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="tw-sweep" d="M18 56 H100 M59 56 V152 L88 96 L117 152 L144 78" fill="none" stroke="url(#twSweep)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
           <circle class="tw-sun" cx="164" cy="48" r="24" fill="url(#twg)"/>
           <circle class="tw-glint" cx="172" cy="38" r="7" fill="url(#twGlint)"/>
           <path class="tw-sparkle" d="M172 30 C172.6 36.4 173.6 37.4 180 38 C173.6 38.6 172.6 39.6 172 46 C171.4 39.6 170.4 38.6 164 38 C170.4 37.4 171.4 36.4 172 30 Z" fill="#FFF8E6"/>
         </g>
       </svg>
-      <p class="hero-wordmark">Tavas <span>World</span></p>
-      <h1>Navigate life with confidence.</h1>
+      <h1 class="hero-wordmark">Tavas <span>World</span></h1>
+      <p class="hero-eyebrow shimmer hero-eyebrow-below">Inspired by Freedom &middot; Navigating Life with Intention</p>
       <p class="hero-intro">Life doesn't follow just one path. Tavas World brings together career guidance, wellness tools, and books to help you move forward with greater clarity and purpose.</p>
       <!-- Tavas Compass stays the primary action (approved 2026-10-11). -->
       <div class="hero-products">
