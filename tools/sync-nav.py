@@ -16,9 +16,10 @@ import os
 
 # ── The master navigation. Edit HERE and re-run to update every page. ──
 NAV_ITEMS = [
-    ('https://tavas.app',        'Tavas App',            '_blank', ''),
+    # Product links all open the same way (same tab), and the app is called "Tavas", as in the stores (Sara, 2026-12-03).
+    ('https://tavas.app',        'Tavas',                '',       ''),
     ('https://tavascompass.com', 'Tavas Compass',        '',       ''),
-    ('https://tavastales.com',   'Tavas Tales',          '_blank', ''),
+    ('https://tavastales.com',   'Tavas Tales',          '',       ''),
     ('books.html',               'Library',              '',       ''),
     ('favorites.html',           'Favorites',            '',       ''),
     ('friends.html',             'Friends &amp; Family', '',       ''),
@@ -46,6 +47,13 @@ FOOTER_SOCIAL = [
     ('https://www.youtube.com/@TavasWorldHQ',      'youtube',   'Tavas World on YouTube'),
     ('https://x.com/TavasWorldLLC',                'twitter-x', 'Tavas World on X'),
     ('https://www.linkedin.com/company/109286368/', 'linkedin',  'Tavas World on LinkedIn'),
+]
+
+# The Tavas family row, the same idea on all four sites (Sara, 2026-12-03).
+FOOTER_FAMILY = [
+    ('https://tavas.app',        'Tavas'),
+    ('https://tavascompass.com', 'Tavas Compass'),
+    ('https://tavastales.com',   'Tavas Tales'),
 ]
 
 FOOTER_TAGLINE = 'Navigating life with intention.'
@@ -126,6 +134,12 @@ def build_footer(indent='  '):
         out.append(f'{i}        </nav>')
     out.append(f'{i}      </div>')
     out.append(f'{i}    </div>')
+    if FOOTER_FAMILY:
+        out.append(f'{i}    <nav class="footer-family" aria-label="The Tavas family">')
+        out.append(f'{i}      <span class="footer-family-label">The Tavas family</span>')
+        for href, label in FOOTER_FAMILY:
+            out.append(f'{i}      <a href="{href}">{label}</a>')
+        out.append(f'{i}    </nav>')
     out.append(f'{i}    <div class="footer-bottom">')
     out.append(f'{i}      <nav class="footer-utility" aria-label="Support and legal">')
     for href, label, target in FOOTER_UTILITY:

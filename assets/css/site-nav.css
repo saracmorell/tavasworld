@@ -351,3 +351,22 @@
 /* Headline style (Sara, 2026-12-02): big page and section headlines in regular-weight Libre Baskerville
    instead of heavy bold, for a lighter, more elegant look. Small card titles stay bold for easy scanning. */
 body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .sara-copy h2, body .legal-wrap h1 { font-weight: 400; letter-spacing: 0; }
+
+/* The Tavas family row (Sara, 2026-12-03): links to the other Tavas products, the same on every Tavas site. */
+.site-footer .footer-family { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 26px; padding: 22px 0; margin-top: 26px; border-top: 0.5px solid rgba(212,168,83,0.18); }
+.site-footer .footer-family-label { width: 100%; text-align: center; font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--tw-nav-gold, #D4A853); }
+.site-footer .footer-family a { font-family: 'Jost', 'Montserrat', sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--tw-nav-cream); text-decoration: none; transition: color 0.25s; }
+.site-footer .footer-family a:hover { color: var(--tw-nav-gold, #D4A853); }
+
+/* Tighter footer (Sara, 2026-12-03): one dividing line instead of two, about a third less space between sections. */
+.site-footer { padding: 28px 48px 22px; }
+.site-footer .footer-social { margin-top: 12px; }
+.site-footer .footer-social a { width: 34px; height: 34px; }
+.site-footer .footer-family { margin-top: 18px; padding: 14px 0 0; gap: 6px 22px; }
+.site-footer .footer-bottom { margin-top: 12px; padding-top: 0; border-top: 0; gap: 6px; }
+@media (max-width: 576px) {
+  .site-footer { padding: 24px 18px 20px; }
+  .site-footer .footer-social { gap: 9px; }
+  .site-footer .footer-family { gap: 6px 16px; }
+  .site-footer .footer-family a { font-size: 0.72rem; letter-spacing: 0.16em; }
+}

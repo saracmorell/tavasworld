@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://www.tavasworld.com/assets/img/tavasworld-share-tw.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Tavas World: Career. Wellness. Stories. Tavas Compass, Tavas App and Tavas Library." />
+<meta property="og:image:alt" content="Tavas World: Career. Wellness. Stories. Tavas Compass, Tavas and Tavas Library." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://www.tavasworld.com/assets/img/tavasworld-share-tw.jpg" />
 <meta property="og:url" content="https://www.tavasworld.com" />
@@ -210,14 +210,14 @@ img, svg, video { max-width: 100%; }
 @keyframes glowDrift { 0% { transform: translate3d(-3%, -2%, 0) scale(1); } 100% { transform: translate3d(3%, 2%, 0) scale(1.08); } }
 .hero > *:not(.hero-bg):not(.hero-glow) { position: relative; z-index: 1; }
 .hero-logo { width: 168px; height: 168px; margin: 4px auto 14px; display:block; overflow: visible; }
-.hero-logo .tw-path { stroke-dasharray: 520; stroke-dashoffset: 520; animation: drawPath 1.6s cubic-bezier(.65,0,.35,1) .25s forwards; }
-.hero-logo .tw-sun { transform-origin: 164px 48px; transform: scale(0); opacity: 0; animation: sunRise .7s cubic-bezier(.34,1.56,.64,1) 1.65s forwards; }
+.hero-logo .tw-path { stroke-dasharray: 520; stroke-dashoffset: 520; animation: drawPath 1s cubic-bezier(.65,0,.35,1) .05s forwards; }
+.hero-logo .tw-sun { transform-origin: 164px 48px; transform: scale(0); opacity: 0; animation: sunRise .55s cubic-bezier(.34,1.56,.64,1) .95s forwards; }
 @keyframes drawPath { to { stroke-dashoffset: 0; } }
 @keyframes sunRise { to { transform: scale(1); opacity: 1; } }
 @keyframes sunGlow { 0%,100% { filter: drop-shadow(0 0 0 rgba(236,138,69,0)); } 50% { filter: drop-shadow(0 0 10px rgba(236,138,69,.55)); } }
 /* Logo effects (Sara, 2026-12-02): a sunset shimmer runs across the TW, then the glossy spot on the sun sparkles. No glow around the sun. */
-.hero-logo .tw-sparkle { transform-box: fill-box; transform-origin: center; opacity: 0; filter: drop-shadow(0 0 3px rgba(255,248,230,.95)); animation: sparkle 6s ease-out 2.85s infinite; }
-.hero-logo .tw-glint { transform-box: fill-box; transform-origin: center; opacity: 0; animation: glintIn .5s ease 2.1s forwards, glintFlare 6s ease-out 2.85s infinite; }
+.hero-logo .tw-sparkle { transform-box: fill-box; transform-origin: center; opacity: 0; filter: drop-shadow(0 0 3px rgba(255,248,230,.95)); animation: sparkle 6s ease-out 2.1s infinite; }
+.hero-logo .tw-glint { transform-box: fill-box; transform-origin: center; opacity: 0; animation: glintIn .4s ease 1.35s forwards, glintFlare 6s ease-out 2.1s infinite; }
 @keyframes sparkle { 0% { opacity: 0; transform: scale(.3); } 5% { opacity: .95; transform: scale(1); } 12% { opacity: 0; transform: scale(.5); } 100% { opacity: 0; transform: scale(.3); } }
 @keyframes glintIn { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: scale(1); } }
 @keyframes glintFlare { 0% { opacity: .8; transform: scale(1); } 5% { opacity: 1; transform: scale(1.5); } 14% { opacity: .8; transform: scale(1); } 100% { opacity: .8; transform: scale(1); } }
@@ -282,7 +282,7 @@ img, svg, video { max-width: 100%; }
  "alternateName": "Tavas World",
  "url": "https://www.tavasworld.com/",
  "logo": "https://www.tavasworld.com/assets/img/icon-512.png",
- "description": "Career tools, wellness tools, and books: Tavas Compass, Tavas App, Tavas Tales, and the Tavas Library.",
+ "description": "Career tools, wellness tools, and books: Tavas Compass, Tavas, Tavas Tales, and the Tavas Library.",
  "foundingDate": "2024-02",
  "foundingLocation": {
   "@type": "Place",
@@ -316,9 +316,9 @@ img, svg, video { max-width: 100%; }
       <span class="header-logo-text">TAVAS <span>WORLD</span></span>
     </a>
     <nav id="navbar">
-      <a href="https://tavas.app" target="_blank" rel="noopener">Tavas App</a>
+      <a href="https://tavas.app">Tavas</a>
       <a href="https://tavascompass.com">Tavas Compass</a>
-      <a href="https://tavastales.com" target="_blank" rel="noopener">Tavas Tales</a>
+      <a href="https://tavastales.com">Tavas Tales</a>
       <a href="books.html">Library</a>
       <a href="favorites.html">Favorites</a>
       <a href="friends.html">Friends &amp; Family</a>
@@ -338,7 +338,7 @@ img, svg, video { max-width: 100%; }
           <linearGradient id="twg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CF6A"/><stop offset=".55" stop-color="#EC8A45"/><stop offset="1" stop-color="#D0566A"/></linearGradient>
           <linearGradient id="twSweep" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="70" y2="0">
             <stop offset="0" stop-color="#FFF4CF" stop-opacity="0"/><stop offset=".35" stop-color="#F6CF6A" stop-opacity=".9"/><stop offset=".5" stop-color="#FFF8E6" stop-opacity="1"/><stop offset=".65" stop-color="#F6CF6A" stop-opacity=".9"/><stop offset="1" stop-color="#FFF4CF" stop-opacity="0"/>
-            <animateTransform attributeName="gradientTransform" type="translate" values="-90 0;220 0;220 0" keyTimes="0;.16;1" dur="6s" begin="1.9s" repeatCount="indefinite"/>
+            <animateTransform attributeName="gradientTransform" type="translate" values="-90 0;220 0;220 0" keyTimes="0;.16;1" dur="6s" begin="1.2s" repeatCount="indefinite"/>
           </linearGradient>
           <radialGradient id="twGlint"><stop offset="0" stop-color="#FFFBEF" stop-opacity=".95"/><stop offset=".45" stop-color="#FFF1C9" stop-opacity=".55"/><stop offset="1" stop-color="#FFF1C9" stop-opacity="0"/></radialGradient>
         </defs>
@@ -357,10 +357,10 @@ img, svg, video { max-width: 100%; }
       <div class="hero-products">
         <a class="prod-card" href="#app">
           <div class="prod-media"><img src="assets/img/web/tavas-app-icon.webp" alt="" width="112" height="112" class="app-icon-card"></div>
-          <span class="prod-label">Tavas App</span>
+          <span class="prod-label">Tavas</span>
           <h3>Your AI wellness and peptide companion.</h3>
           <p class="prod-sub">Track doses, water, workouts, and mood, with your AI companion by your side.</p>
-          <span class="prod-cta">Try Tavas App</span>
+          <span class="prod-cta">Try Tavas</span>
         </a>
         <a class="prod-card primary" href="https://tavascompass.com" target="_blank" rel="noopener">
           <div class="prod-media"><img src="assets/img/web/compass-emblem.webp" alt="" width="128" height="128"></div>
@@ -386,7 +386,7 @@ img, svg, video { max-width: 100%; }
     <section class="split split-app" id="app" style="background: var(--choc);">
       <div class="split-inner">
         <div class="split-copy">
-          <span class="sec-label">Tavas App</span>
+          <span class="sec-label">Tavas</span>
           <h2 class="sec-headline">Your AI wellness and<br>peptide companion.</h2>
           <p class="sec-body">Tavas is the wellness and peptide tracker with an AI companion who remembers you. Stop juggling notes, reminders, and five different apps: your peptides, supplements, water, workouts, and reflections live in one beautiful place.</p>
           <div class="app-grid">
@@ -565,6 +565,12 @@ img, svg, video { max-width: 100%; }
           </nav>
         </div>
       </div>
+      <nav class="footer-family" aria-label="The Tavas family">
+        <span class="footer-family-label">The Tavas family</span>
+        <a href="https://tavas.app">Tavas</a>
+        <a href="https://tavascompass.com">Tavas Compass</a>
+        <a href="https://tavastales.com">Tavas Tales</a>
+      </nav>
       <div class="footer-bottom">
         <nav class="footer-utility" aria-label="Support and legal">
           <a href="contact.html">Contact</a>
