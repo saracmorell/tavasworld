@@ -24,6 +24,7 @@ NAV_ITEMS = [
     ('favorites.html',           'Favorites',            '',       ''),
     ('friends.html',             'Friends &amp; Family', '',       ''),
     ('about.html',               'About',                '',       ''),
+    ('contact.html',             'Contact',              '',       ''),
 ]
 
 # ── The master footer. Edit HERE and re-run to update every page. ──

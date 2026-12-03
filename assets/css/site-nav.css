@@ -370,3 +370,12 @@ body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .
   .site-footer .footer-family { gap: 6px 16px; }
   .site-footer .footer-family a { font-size: 0.72rem; letter-spacing: 0.16em; }
 }
+
+/* Mid-size screens (Sara, 2026-12-03): with 8 menu items the row no longer fits beside the logo below about
+   1200px, so the menu button takes over there, exactly like on phones. Menu labels never wrap. */
+#navbar a { white-space: nowrap; }
+@media (min-width: 769px) and (max-width: 1199px) {
+  #navbar { display: none; position: absolute; top: 72px; left: 0; right: 0; background: var(--tw-nav-bg-mobile); flex-direction: column; align-items: center; padding: 24px 20px; gap: 20px; border-bottom: 0.5px solid var(--tw-nav-border); }
+  #navbar.show { display: flex; }
+  .mobile-nav-toggle { display: block; }
+}
