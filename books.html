@@ -466,6 +466,10 @@
     .coming-card { cursor: default; }
     .coming-card:hover { transform: none; }
     .coming-card .book-card-title { margin-bottom: 4px; }
+    /* Coming-soon covers (Sara, 2026-12-04): real cover, gold badge, no link until it's on Amazon. */
+    .coming-wrap { position: relative; }
+    .coming-wrap img { filter: saturate(.85); }
+    .coming-badge { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); white-space: nowrap; padding: 6px 12px; border-radius: 999px; font-family: 'Montserrat', sans-serif; font-size: .62rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #1C1208; background: linear-gradient(90deg,#F6CF6A,#EC8A45); box-shadow: 0 4px 12px rgba(0,0,0,.35); }
     .coming-cover { width: 100%; height: 200px; margin-bottom: 14px; border-radius: 6px; border: 1px dashed rgba(212,168,83,0.5); background: radial-gradient(ellipse at 50% 40%, rgba(246,207,106,0.12), rgba(212,168,83,0.03) 70%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
     .coming-cover strong { font-family: 'Libre Baskerville', serif; font-size: 1.25rem; background: linear-gradient(90deg, #F6CF6A, #EC8A45); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
     .coming-cover span { font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cream-mid); }
@@ -674,9 +678,14 @@
               <span class="book-card-cta">View on Amazon</span>
             </a>
             <div class="book-card coming-card" aria-label="WIRE IT! Electrician coloring book, coming soon">
-              <div class="coming-cover"><strong>Coming Soon</strong></div>
+              <div class="coming-wrap"><img src="assets/img/web/wireit.webp" alt="WIRE IT! An Electrician Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"><span class="coming-badge">Coming Soon</span></div>
               <h3 class="book-card-title">WIRE IT!</h3>
               <div class="book-card-sub">Electrician</div>
+            </div>
+            <div class="book-card coming-card" aria-label="PIPE IT! Plumber coloring book, coming soon">
+              <div class="coming-wrap"><img src="assets/img/web/pipeit.webp" alt="PIPE IT! A Plumber Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"><span class="coming-badge">Coming Soon</span></div>
+              <h3 class="book-card-title">PIPE IT!</h3>
+              <div class="book-card-sub">Plumber</div>
             </div>
           </div>
           <p class="series-more">More careers are on the way. What job should kids color next?<a href="contact.html?topic=job#contact-form">Suggest a job &rarr;</a></p>
