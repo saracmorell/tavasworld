@@ -3,52 +3,68 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tavas World · Links</title>
-  <meta name="description" content="Apps, career tools and children's books for real life. Shop Color & Learn coloring books and get Tavas, Tavas Tales and Tavas Compass.">
+  <title>Tavas World | Children's Books &amp; Apps</title>
+  <meta name="description" content="Shop Raspen &amp; Sylas picture books and Color &amp; Learn coloring books, and get the Tavas World apps: Tavas, Tavas Tales and Tavas Compass.">
   <link rel="canonical" href="https://www.tavasworld.com/links">
-  <meta property="og:title" content="Tavas World">
+  <meta property="og:title" content="Tavas World | Children's Books &amp; Apps">
+  <meta property="og:url" content="https://www.tavasworld.com/links">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:description" content="Apps, career tools and children's books for real life.">
   <meta property="og:image" content="https://www.tavasworld.com/assets/img/tavasworld-share.jpg">
   <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/site-nav.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     /* Link-in-bio page (Sara, 2026-12-04): one link for every social profile. Books go straight to Amazon. */
     @font-face { font-family: "Jost"; font-weight: 600; font-display: swap; src: url("assets/fonts/jost-latin-600-normal.woff2") format("woff2"); }
     * { box-sizing: border-box; }
     body { margin: 0; background: radial-gradient(120% 60% at 50% 0%, #2A1C10 0%, #120C06 60%); color: #EFE4CC; font-family: Montserrat, system-ui, sans-serif; min-height: 100vh; }
-    .wrap { max-width: 480px; margin: 0 auto; padding: 32px 20px 28px; }
+    .wrap { max-width: 480px; margin: 0 auto; padding: 32px 20px 40px; }
+    .apps { display: grid; gap: 12px; }
+    .app { margin-bottom: 0 !important; }
     .brand { text-align: center; }
     .brand img { width: 84px; height: auto; }
     .brand h1 { font-family: "Jost", Montserrat, sans-serif; font-weight: 600; font-size: 1.35rem; letter-spacing: .28em; margin: 10px 0 4px; color: #F5ECD7; }
     .brand h1 span { background: linear-gradient(90deg,#F6CF6A,#EC8A45); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
     .brand p { font-family: "Playfair Display", Georgia, serif; font-style: italic; color: #D4A853; margin: 0; font-size: 1rem; }
     .label { font-family: "Jost", Montserrat, sans-serif; font-weight: 600; font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: #D4A853; margin: 28px 0 10px; text-align: center; }
-    .books { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .book { display: block; text-decoration: none; color: #EFE4CC; text-align: center; background: rgba(239,228,204,.04); border: 1px solid rgba(212,168,83,.22); border-radius: 14px; padding: 8px 8px 10px; transition: border-color .2s, transform .2s; }
+    .books { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .book { display: block; text-decoration: none; color: #EFE4CC; text-align: center; background: linear-gradient(180deg,#3A2818,#22170D); border: 1px solid rgba(212,168,83,.22); border-radius: 14px; padding: 8px 8px 10px; transition: border-color .2s, transform .2s; }
     .book:hover, .book:focus-visible { border-color: #D4A853; transform: translateY(-2px); }
-    .book img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 8px; display: block; }
+    .book img { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 0; display: block; background: none; filter: drop-shadow(0 6px 12px rgba(0,0,0,.45)); }
     .book b { display: block; font-family: "Jost", Montserrat, sans-serif; font-weight: 600; font-size: .78rem; letter-spacing: .12em; margin-top: 8px; }
-    .book small { display: block; font-size: .66rem; color: #E3D3B0; margin-top: 2px; }
+    .book small { display: block; font-size: .76rem; line-height: 1.35; color: #E3D3B0; margin-top: 4px; min-height: 2.7em; }
+    .book .see { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: .74rem; font-weight: 600; color: #F6CF6A; }
     .shop { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 10px; min-height: 50px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: .9rem; color: #1C1208; background: linear-gradient(90deg,#F6CF6A,#EC8A45,#E07A3C); background-size: 170% 100%; transition: background-position .45s; }
     .shop:hover, .shop:focus-visible { background-position: 100% 0; }
-    .app { display: flex; align-items: center; gap: 14px; background: rgba(239,228,204,.04); border: 1px solid rgba(212,168,83,.22); border-radius: 16px; padding: 12px 14px; margin-bottom: 10px; }
-    .app > img { width: 52px; height: 52px; border-radius: 12px; object-fit: contain; flex: none; }
-    .app .txt { flex: 1; min-width: 0; }
-    .app .txt b { display: block; font-family: "Jost", Montserrat, sans-serif; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .9rem; color: #F5ECD7; }
-    .app .txt small { display: block; color: #E3D3B0; font-size: .78rem; margin-top: 2px; }
-    .stores { display: flex; gap: 6px; flex: none; }
-    .stores a, .go { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid rgba(212,168,83,.45); color: #F5ECD7; text-decoration: none; font-size: 1.15rem; transition: background .2s, color .2s; }
-    .stores a:hover, .stores a:focus-visible, .go:hover, .go:focus-visible { background: #D4A853; color: #1C1208; }
-    .site { display: block; text-align: center; margin-top: 18px; color: #EFE4CC; text-decoration: none; font-size: .85rem; font-weight: 500; }
-    .site:hover { color: #F6CF6A; }
-    .social { display: flex; justify-content: center; gap: 8px; margin-top: 22px; }
-    .social a { width: 38px; height: 38px; border-radius: 50%; border: 1px solid #D4A853; color: #D4A853; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
-    .social a:hover, .social a:focus-visible { background: #D4A853; color: #1C1208; }
-    .copy { text-align: center; font-size: .7rem; color: #E3D3B0; margin-top: 18px; }
+    .app { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; background: linear-gradient(180deg,#3A2818,#22170D); border: 1px solid rgba(212,168,83,.35); border-radius: 18px; padding: 18px 16px; margin-bottom: 12px; }
+    .app .head { display: flex; align-items: center; justify-content: flex-start; gap: 14px; width: 100%; max-width: 264px; }
+    .app .head img { width: 60px; height: 60px; border-radius: 14px; object-fit: cover; flex: none; box-shadow: 0 0 0 1px rgba(239,228,204,.35), 0 6px 16px rgba(0,0,0,.45); }
+    .app .head img.emblem { object-fit: contain; box-shadow: none; }
+    .app .txt { text-align: left; }
+    .app .txt b { display: block; font-family: "Jost", Montserrat, sans-serif; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: .95rem; color: #F5ECD7; }
+    .app .txt small { display: block; color: #E3D3B0; font-size: .8rem; margin-top: 2px; }
+    .stores { display: flex; justify-content: flex-start; gap: 10px; width: 100%; max-width: 264px; }
+    .stores a { display: inline-flex; line-height: 0; border-radius: 8px; transition: transform .2s, box-shadow .2s; }
+    .stores a:hover, .stores a:focus-visible { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+    .stores img { height: 40px; width: auto; display: block; }
+    .go { display: flex; width: 100%; max-width: 264px; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #D4A853; color: #F5ECD7; text-decoration: none; font-size: .82rem; font-weight: 600; transition: background .2s, color .2s; }
+    .go:hover, .go:focus-visible { background: #D4A853; color: #1C1208; }
+    @media (min-width: 900px) {
+      .wrap { max-width: 1040px; padding: 56px 32px 56px; }
+      .brand img { width: 104px; } .brand h1 { font-size: 1.7rem; } .brand p { font-size: 1.15rem; }
+      .label { margin-top: 44px; }
+      .books { max-width: 640px; margin: 0 auto; gap: 20px; }
+      .shop { max-width: 640px; margin: 16px auto 0; }
+      .apps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .app { justify-content: space-between; padding: 24px 18px; }
+    }
     a:focus-visible { outline: 2px solid #D4A853; outline-offset: 3px; }
   </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tavas World LLC","url":"https://www.tavasworld.com","logo":"https://www.tavasworld.com/assets/img/icon-512.png","sameAs":["https://www.facebook.com/TavasWorldHQ","https://www.instagram.com/tavasworld/","https://www.tiktok.com/@tavasworldhq","https://www.youtube.com/@TavasWorldHQ","https://x.com/TavasWorldLLC","https://www.linkedin.com/company/109286368/"]}</script>
   <!-- Google Analytics (Sara, 2026-12-03): visit statistics for tavasworld.com. Described on the Privacy page. -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7PCWYYZCXQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-7PCWYYZCXQ');</script>
@@ -61,48 +77,70 @@
       <p>Apps, career tools &amp; children's books for real life</p>
     </header>
 
-    <h2 class="label">Color &amp; Learn coloring books</h2>
+    <h2 class="label">Shop the books</h2>
     <div class="books">
-      <a class="book" href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" rel="noopener"><img src="assets/img/web/buildit.webp" alt="BUILD IT! coloring book cover" loading="lazy"><b>BUILD IT!</b><small>Builders</small></a>
-      <a class="book" href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" rel="noopener"><img src="assets/img/web/fixit.webp" alt="FIX IT! coloring book cover" loading="lazy"><b>FIX IT!</b><small>Mechanics</small></a>
-      <a class="book" href="https://www.amazon.com/dp/B0HT956955" target="_blank" rel="noopener"><img src="assets/img/web/coolit.webp" alt="COOL IT! coloring book cover" loading="lazy"><b>COOL IT!</b><small>HVAC techs</small></a>
+      <a class="book" href="books.html#raspen-sylas"><img src="assets/img/web/rs2-cover.webp" alt="The Adventures of Raspen and Sylas book cover" loading="lazy"><b>RASPEN &amp; SYLAS</b><small>Picture books with life lessons in every story</small><span class="see">See the series <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
+      <a class="book" href="books.html#color-learn"><img src="assets/img/web/buildit.webp" alt="Color and Learn BUILD IT! coloring book cover" loading="lazy"><b>COLOR &amp; LEARN</b><small>Coloring books that teach kids the trades</small><span class="see">See the series <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
     </div>
     <a class="shop" href="books.html">See all books <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
 
-    <h2 class="label">Apps</h2>
+    <h2 class="label">Get the apps</h2>
+    <div class="apps">
     <div class="app">
-      <img src="assets/img/web/tavas-app-icon.webp" alt="">
-      <div class="txt"><b>Tavas</b><small>Wellness &amp; peptide tracker</small></div>
+      <div class="head"><img src="assets/img/web/tavas-app-icon.webp" alt="Tavas app icon"><div class="txt"><b>Tavas</b><small>Wellness &amp; peptide tracker</small></div></div>
       <div class="stores">
-        <a href="https://apps.apple.com/app/id6832662303" target="_blank" rel="noopener" aria-label="Tavas on the App Store"><i class="bi bi-apple"></i></a>
-        <a href="https://play.google.com/store/apps/details?id=com.shineon.journal" target="_blank" rel="noopener" aria-label="Tavas on Google Play"><i class="bi bi-google-play"></i></a>
+        <a href="https://apps.apple.com/app/id6832662303" target="_blank" rel="noopener" aria-label="Download Tavas on the App Store"><img src="assets/img/badges/app-store-black.svg" alt="Download on the App Store" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.shineon.journal" target="_blank" rel="noopener" aria-label="Get Tavas on Google Play"><img src="assets/img/badges/google-play-black.png" alt="Get it on Google Play" height="40"></a>
       </div>
     </div>
     <div class="app">
-      <img src="assets/img/web/tavas-tales-logo-gold.webp" alt="">
-      <div class="txt"><b>Tavas Tales</b><small>Family stories app</small></div>
+      <div class="head"><img src="assets/img/web/tavas-tales-app-icon.webp" alt="Tavas Tales app icon"><div class="txt"><b>Tavas Tales</b><small>Storybooks from your photos, read in your voice</small></div></div>
       <div class="stores">
-        <a href="https://apps.apple.com/app/id6834112332" target="_blank" rel="noopener" aria-label="Tavas Tales on the App Store"><i class="bi bi-apple"></i></a>
-        <a href="https://play.google.com/store/apps/details?id=com.tavasworld.tavastales" target="_blank" rel="noopener" aria-label="Tavas Tales on Google Play"><i class="bi bi-google-play"></i></a>
+        <a href="https://apps.apple.com/app/id6834112332" target="_blank" rel="noopener" aria-label="Download Tavas Tales on the App Store"><img src="assets/img/badges/app-store-black.svg" alt="Download on the App Store" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.tavasworld.tavastales" target="_blank" rel="noopener" aria-label="Get Tavas Tales on Google Play"><img src="assets/img/badges/google-play-black.png" alt="Get it on Google Play" height="40"></a>
       </div>
     </div>
     <div class="app">
-      <img src="assets/img/web/compass-emblem.webp" alt="">
-      <div class="txt"><b>Tavas Compass</b><small>Career intelligence</small></div>
-      <a class="go" href="https://tavascompass.com" target="_blank" rel="noopener" aria-label="Open Tavas Compass"><i class="bi bi-arrow-up-right"></i></a>
+      <div class="head"><img class="emblem" src="assets/img/web/compass-emblem.webp" alt=""><div class="txt"><b>Tavas Compass</b><small>Is your career future-proof? Find out free.</small></div></div>
+      <a class="go" href="https://tavascompass.com" target="_blank" rel="noopener">Visit tavascompass.com <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
     </div>
 
-    <a class="site" href="index.html">Visit tavasworld.com <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-
-    <nav class="social" aria-label="Tavas World on social media">
-      <a href="https://www.facebook.com/TavasWorldHQ" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-      <a href="https://www.instagram.com/tavasworld/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-      <a href="https://www.tiktok.com/@tavasworldhq" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
-      <a href="https://www.youtube.com/@TavasWorldHQ" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-      <a href="https://x.com/TavasWorldLLC" target="_blank" rel="noopener" aria-label="X"><i class="bi bi-twitter-x"></i></a>
-      <a href="https://www.linkedin.com/company/109286368/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-    </nav>
-    <p class="copy">© 2026 Tavas World LLC</p>
+    </div>
   </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="index.html" class="footer-logo-wrap" aria-label="Tavas World home">
+            <img src="assets/img/web/tw-logo-sunset.webp" alt="" class="footer-logo-img" loading="lazy" decoding="async">
+            <span class="footer-logo-text">TAVAS <span>WORLD</span></span>
+          </a>
+          <p class="footer-tagline">Navigating life with intention.</p>
+          <nav class="footer-social" aria-label="Tavas World on social media">
+            <a href="https://www.facebook.com/TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/tavasworld/" target="_blank" rel="noopener" aria-label="Tavas World on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@tavasworldhq" target="_blank" rel="noopener" aria-label="Tavas World on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@TavasWorldHQ" target="_blank" rel="noopener" aria-label="Tavas World on YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="https://x.com/TavasWorldLLC" target="_blank" rel="noopener" aria-label="Tavas World on X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+            <a href="https://www.linkedin.com/company/109286368/" target="_blank" rel="noopener" aria-label="Tavas World on LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          </nav>
+        </div>
+      </div>
+      <nav class="footer-family" aria-label="The Tavas family">
+        <span class="footer-family-label">The Tavas family</span>
+        <a href="https://tavas.app">Tavas</a>
+        <a href="https://tavascompass.com">Tavas Compass</a>
+        <a href="https://tavastales.com">Tavas Tales</a>
+      </nav>
+      <div class="footer-bottom">
+        <nav class="footer-utility" aria-label="Support and legal">
+          <a href="contact.html">Contact</a>
+          <a href="terms.html">Terms</a>
+          <a href="privacy.html">Privacy</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 Tavas World LLC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

@@ -379,3 +379,7 @@ body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .
   #navbar.show { display: flex; }
   .mobile-nav-toggle { display: block; }
 }
+
+/* Gold dot between the Tavas family names, like tavastales.com (Sara, 2026-12-04) */
+.site-footer .footer-family { column-gap: 12px !important; }
+.site-footer .footer-family a + a::before { content: "\00B7"; color: var(--tw-nav-gold, #D4A853); margin-right: 12px; letter-spacing: 0; display: inline-block; }
