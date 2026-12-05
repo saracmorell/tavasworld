@@ -62,6 +62,20 @@
       .apps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
       .app { justify-content: space-between; padding: 24px 18px; }
     }
+    .sublabel { text-align: center; font-size: .82rem; color: #E3D3B0; margin: 4px 0 10px; }
+    .sublabel ~ .sublabel { margin-top: 18px; }
+    .brows { display: grid; gap: 10px; }
+    .brow { display: flex; align-items: center; gap: 12px; padding: 10px 12px; text-decoration: none; color: #EFE4CC; background: linear-gradient(180deg,#3A2818,#22170D); border: 1px solid rgba(212,168,83,.3); border-radius: 14px; transition: border-color .2s, transform .2s; }
+    .brow:hover, .brow:focus-visible { border-color: #D4A853; transform: translateY(-1px); }
+    .thumb { width: 58px; height: 75px; object-fit: cover; border-radius: 4px; flex: none; box-shadow: 0 6px 12px rgba(0,0,0,.45); }
+    .thumb.sq { height: 58px; }
+    .btxt { flex: 1; min-width: 0; text-align: left; }
+    .btxt b { display: block; font-family: "Jost", Montserrat, sans-serif; font-weight: 600; font-size: 1rem; letter-spacing: .08em; white-space: nowrap; color: #F5ECD7; }
+    .btxt small { display: block; font-size: .85rem; color: #E3D3B0; margin-top: 3px; }
+    .btxt em { display: block; font-style: normal; font-weight: 600; font-size: .95rem; color: #F6CF6A; margin-top: 2px; }
+    .buy { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 13px; border-radius: 999px; font-size: .78rem; font-weight: 600; white-space: nowrap; color: #1C1208; background: linear-gradient(90deg,#F6CF6A,#EC8A45,#E07A3C); }
+    .buy.alt { background: none; color: #F6CF6A; border: 1px solid rgba(212,168,83,.7); }
+    @media (min-width: 900px) { .brows, .sublabel { max-width: 620px; margin-left: auto; margin-right: auto; } }
     .amz { display: flex; justify-content: center; margin: 16px auto 4px; } .amz img { height: 30px; width: auto; display: block; }
     a:focus-visible { outline: 2px solid #D4A853; outline-offset: 3px; }
   </style>
@@ -79,9 +93,31 @@
     </header>
 
     <h2 class="label">Shop the books</h2>
-    <div class="books">
-      <a class="book" href="books.html#raspen-sylas"><img src="assets/img/web/rs2-cover.webp" alt="The Adventures of Raspen and Sylas book cover" loading="lazy"><b>RASPEN &amp; SYLAS</b><small>Picture books with life lessons in every story</small><span class="see">See the series <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
-      <a class="book" href="books.html#color-learn"><img src="assets/img/web/buildit.webp" alt="Color and Learn BUILD IT! coloring book cover" loading="lazy"><b>COLOR &amp; LEARN</b><small>Coloring books that teach kids the trades</small><span class="see">See the series <i class="bi bi-arrow-right" aria-hidden="true"></i></span></a>
+    <p class="sublabel">Color &amp; Learn coloring books &middot; Ages 3&ndash;6</p>
+    <div class="brows">
+      <a class="brow" href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" rel="noopener">
+        <img class="thumb" src="assets/img/web/buildit.webp" alt="BUILD IT! coloring book cover" loading="lazy">
+        <span class="btxt"><b>BUILD IT!</b><small>Construction</small><em>$9.99</em></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+      <a class="brow" href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" rel="noopener">
+        <img class="thumb" src="assets/img/web/fixit.webp" alt="FIX IT! coloring book cover" loading="lazy">
+        <span class="btxt"><b>FIX IT!</b><small>Auto mechanic</small><em>$9.99</em></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+      <a class="brow" href="https://www.amazon.com/dp/B0HT956955" target="_blank" rel="noopener">
+        <img class="thumb" src="assets/img/web/coolit.webp" alt="COOL IT! coloring book cover" loading="lazy">
+        <span class="btxt"><b>COOL IT!</b><small>HVAC technician</small><em>$9.99</em></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+    </div>
+    <p class="sublabel">Picture books</p>
+    <div class="brows">
+      <a class="brow" href="books.html#raspen-sylas">
+        <img class="thumb sq" src="assets/img/web/rs2-cover.webp" alt="The Adventures of Raspen and Sylas book cover" loading="lazy">
+        <span class="btxt"><b>Raspen &amp; Sylas</b><small>Life lessons in every story</small></span>
+        <span class="buy alt">See series</span>
+      </a>
     </div>
     <a class="amz" href="https://www.amazon.com/stores/Sara-C-Morell/author/B0DVC9X3VJ" target="_blank" rel="noopener" aria-label="Tavas World books available at Amazon"><img src="assets/img/badges/available-at-amazon-rev.png" alt="Available at Amazon" height="30"></a>
     <a class="shop" href="books.html">See all books <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
