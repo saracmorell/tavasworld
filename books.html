@@ -464,6 +464,11 @@
     .book-card-eyebrow { font-family: 'Montserrat', sans-serif; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
     .book-card-note { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; color: var(--cream-mid); margin-bottom: 4px; }
     .book-card .book-card-cta { margin-top: auto; }
+    .book-card-desc { font-size: 0.86rem; line-height: 1.45; max-width: 260px; margin: 4px auto 8px; }
+    .book-card-price { color: var(--cream); font-weight: 500; letter-spacing: 0.02em; }
+    .book-card .coming-cta { margin-top: auto; }
+    .book-group-inside { font-family: 'Montserrat', sans-serif; font-size: 0.82rem; color: var(--cream); max-width: 600px; margin: 10px auto 0; line-height: 1.6; }
+    @media (max-width: 768px) { .book-card-desc { font-size: 0.74rem; line-height: 1.4; margin: 2px auto 6px; } .book-group-inside { font-size: 0.74rem; padding: 0 8px; } }
     .book-card > :nth-last-child(2) { margin-bottom: 16px; }
     .series-more { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--cream-mid); margin: 28px auto 0; line-height: 1.7; }
     .series-more a { font-family: 'Montserrat', sans-serif; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(212,168,83,0.45); padding-bottom: 2px; margin-left: 8px; white-space: nowrap; transition: color 0.2s, border-color 0.2s; }
@@ -597,11 +602,72 @@
 
     <!-- ══ SHELF TABS (jump to a series) ══ -->
     <nav class="shelf-tabs" aria-label="Jump to a series">
-      <a href="#raspen-sylas">Raspen &amp; Sylas</a>
       <a href="#color-learn">Color &amp; Learn</a>
+      <a href="#raspen-sylas">Raspen &amp; Sylas</a>
       <a href="#activity">Coloring</a>
       <a href="#teens">Teens</a>
     </nav>
+
+    <!-- ══ COLOR & LEARN — HOLIDAY ORDER (Sara, 2026-12-05): shown first until Dec 26, then move back below Raspen & Sylas ══ -->
+    <section class="section section-alt shelf-target" id="color-learn">
+      <div class="section-inner">
+        <div class="book-group" id="color-learn-group">
+          <h3 class="book-group-label">Color &amp; Learn · Ages 3 to 6</h3>
+          <p class="book-group-note">Real jobs, tools, and machines.</p>
+          <p class="book-group-inside">Every book includes 30 pages to color, a fun fact and a word to trace on every page, 5 bonus activities, and a certificate to earn.</p>
+          <div class="books-grid">
+            <a href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" class="book-card">
+              <img src="assets/img/web/buildit.webp" alt="BUILD IT! A Construction Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
+              <div class="book-card-eyebrow">Construction</div>
+              <h3 class="book-card-title">BUILD IT!</h3>
+              <div class="book-card-sub book-card-desc">From the surveyor to the finished building: the machines, tools, and trades that build.</div>
+              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <span class="book-card-cta">Buy on Amazon</span>
+            </a>
+            <a href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" class="book-card">
+              <img src="assets/img/web/fixit.webp" alt="FIX IT! An Automotive Mechanic Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
+              <div class="book-card-eyebrow">Auto Mechanic</div>
+              <h3 class="book-card-title">FIX IT!</h3>
+              <div class="book-card-sub book-card-desc">Step into the repair shop: engines, brakes, tires, and the tools mechanics use.</div>
+              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <span class="book-card-cta">Buy on Amazon</span>
+            </a>
+            <a href="https://www.amazon.com/dp/B0HT956955" target="_blank" class="book-card">
+              <img src="assets/img/web/coolit.webp" alt="COOL IT! An HVAC Technician Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
+              <div class="book-card-eyebrow">HVAC Technician</div>
+              <h3 class="book-card-title">COOL IT!</h3>
+              <div class="book-card-sub book-card-desc">Thermostats, furnaces, AC units, and how HVAC techs keep homes comfortable.</div>
+              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <span class="book-card-cta">Buy on Amazon</span>
+            </a>
+            <div class="book-card coming-card" aria-label="WIRE IT! Electrician coloring book, coming soon">
+              <div class="coming-wrap"><img src="assets/img/web/wireit.webp" alt="WIRE IT! An Electrician Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
+              <div class="book-card-eyebrow">Electrician</div>
+              <h3 class="book-card-title">WIRE IT!</h3>
+              <div class="book-card-sub book-card-desc">Outlets, switches, solar panels, and the tools electricians use.</div>
+              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
+            </div>
+            <div class="book-card coming-card" aria-label="PIPE IT! Plumber coloring book, coming soon">
+              <div class="coming-wrap"><img src="assets/img/web/pipeit.webp" alt="PIPE IT! A Plumber Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
+              <div class="book-card-eyebrow">Plumber</div>
+              <h3 class="book-card-title">PIPE IT!</h3>
+              <div class="book-card-sub book-card-desc">Faucets, toilets, water heaters, and how plumbers fix leaks and drains.</div>
+              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
+            </div>
+            <div class="book-card coming-card" aria-label="FARM IT! Farmer coloring book, coming soon">
+              <div class="coming-wrap"><img src="assets/img/web/farmit.webp" alt="FARM IT! A Farmer Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
+              <div class="book-card-eyebrow">Farmer</div>
+              <h3 class="book-card-title">FARM IT!</h3>
+              <div class="book-card-sub book-card-desc">Tractors, combines, crops, and potatoes from seed to harvest.</div>
+              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
+            </div>
+          </div>
+          <p class="series-more">More careers are on the way. What job should kids color next?<a href="contact.html?topic=job#contact-form">Suggest a job &rarr;</a></p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
 
     <!-- ══ FEATURED SERIES ══ -->
     <section class="section shelf-target" id="raspen-sylas">
@@ -614,39 +680,43 @@
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs1-v5.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261126" alt="The Adventures of Raspen &amp; Sylas, Book 1: A Tale of Friendship, cover" width="280" height="280" loading="eager" decoding="async">
             <div class="book-card-eyebrow">Book 1 · Friendship</div>
             <h3 class="book-card-title series-title">A Tale of Friendship</h3>
-            <div class="book-card-note">Free with Kindle Unlimited</div>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">A heartwarming first adventure about what it means to be a friend.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
           <a href="https://www.amazon.com/Adventures-Raspen-Sylas-Bear-Share-ebook/dp/B0DSPLL7G8" target="_blank" rel="noopener" class="book-card series-card">
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs2-v6.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261128" alt="The Adventures of Raspen &amp; Sylas, Book 2: The Bear That Won't Share, cover" width="280" height="280" loading="eager" decoding="async">
             <div class="book-card-eyebrow">Book 2 · Sharing</div>
             <h3 class="book-card-title series-title">The Bear That Won't Share</h3>
-            <div class="book-card-note">Free with Kindle Unlimited</div>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">When a bear won’t share, everyone learns why giving feels good.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
           <a href="https://www.amazon.com/dp/B0HR81W3N6" target="_blank" rel="noopener" class="book-card series-card">
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs3.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261118" alt="The Adventures of Raspen &amp; Sylas, Book 3: Rune the Sneaky Raccoon, cover" width="280" height="280" loading="eager" decoding="async">
             <div class="book-card-eyebrow">Book 3 · Honesty &amp; Trust</div>
             <h3 class="book-card-title series-title">Rune the Sneaky Raccoon</h3>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">A story about telling the truth and earning back trust.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
           <a href="https://www.amazon.com/dp/B0HRHWSQMM" target="_blank" rel="noopener" class="book-card series-card">
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs4.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261118" alt="The Adventures of Raspen &amp; Sylas, Book 4: Koa Discovers Courage, cover" width="280" height="280" loading="lazy" decoding="async">
             <div class="book-card-eyebrow">Book 4 · Courage</div>
             <h3 class="book-card-title series-title">Koa Discovers Courage</h3>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">Koa learns that being brave means trying, even when you’re scared.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
           <a href="https://www.amazon.com/dp/B0HMRDWDFK" target="_blank" rel="noopener" class="book-card series-card">
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs5-v3.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261128" alt="The Adventures of Raspen &amp; Sylas, Book 5: Pax Finds His Voice, cover" width="280" height="280" loading="lazy" decoding="async">
             <div class="book-card-eyebrow">Book 5 · Speaking Up</div>
             <h3 class="book-card-title series-title">Pax Finds His Voice</h3>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">Pax learns to speak up, with a little help from his friends.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
           <a href="https://www.amazon.com/dp/B0HS2V3S1G" target="_blank" rel="noopener" class="book-card series-card">
             <img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs6-v2.jpg?width=560&amp;height=560&amp;resize=contain&amp;quality=85&amp;v=20261128" alt="The Adventures of Raspen &amp; Sylas, Book 6: Bodhi's Not So Perfect Plan, cover" width="280" height="280" loading="lazy" decoding="async">
             <div class="book-card-eyebrow">Book 6 · Flexibility &amp; Teamwork</div>
             <h3 class="book-card-title series-title">Bodhi's Not So Perfect Plan</h3>
-            <span class="book-card-cta">View on Amazon</span>
+            <div class="book-card-sub book-card-desc">When plans go sideways, Bodhi learns to bend and work as a team.</div>
+            <span class="book-card-cta">Buy on Amazon</span>
           </a>
         </div>
         <p class="series-more">Book 7 is in the works. Have a lesson you'd love Raspen &amp; Sylas to explore?<a href="contact.html?topic=lesson#contact-form">Suggest a lesson &rarr;</a></p>
@@ -661,49 +731,6 @@
         <div class="sec-label">The Collection</div>
         <h2 class="sec-title">Coloring Books &amp; More</h2>
 
-        <div class="book-group shelf-target" id="color-learn">
-          <h3 class="book-group-label">Color &amp; Learn · Ages 3 to 6</h3>
-          <p class="book-group-note">Real jobs, tools, and machines.</p>
-          <div class="books-grid">
-            <a href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" class="book-card">
-              <img src="assets/img/web/buildit.webp" alt="BUILD IT! A Construction Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
-              <h3 class="book-card-title">BUILD IT!</h3>
-              <div class="book-card-sub">Construction</div>
-              <span class="book-card-cta">View on Amazon</span>
-            </a>
-            <a href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" class="book-card">
-              <img src="assets/img/web/fixit.webp" alt="FIX IT! An Automotive Mechanic Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
-              <h3 class="book-card-title">FIX IT!</h3>
-              <div class="book-card-sub">Auto Mechanic</div>
-              <span class="book-card-cta">View on Amazon</span>
-            </a>
-            <a href="https://www.amazon.com/dp/B0HT956955" target="_blank" class="book-card">
-              <img src="assets/img/web/coolit.webp" alt="COOL IT! An HVAC Technician Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async">
-              <h3 class="book-card-title">COOL IT!</h3>
-              <div class="book-card-sub">HVAC Technician</div>
-              <span class="book-card-cta">View on Amazon</span>
-            </a>
-            <div class="book-card coming-card" aria-label="WIRE IT! Electrician coloring book, coming soon">
-              <div class="coming-wrap"><img src="assets/img/web/wireit.webp" alt="WIRE IT! An Electrician Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
-              <h3 class="book-card-title">WIRE IT!</h3>
-              <div class="book-card-sub">Electrician</div>
-              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
-            </div>
-            <div class="book-card coming-card" aria-label="PIPE IT! Plumber coloring book, coming soon">
-              <div class="coming-wrap"><img src="assets/img/web/pipeit.webp" alt="PIPE IT! A Plumber Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
-              <h3 class="book-card-title">PIPE IT!</h3>
-              <div class="book-card-sub">Plumber</div>
-              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
-            </div>
-            <div class="book-card coming-card" aria-label="FARM IT! Farmer coloring book, coming soon">
-              <div class="coming-wrap"><img src="assets/img/web/farmit.webp" alt="FARM IT! A Farmer Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
-              <h3 class="book-card-title">FARM IT!</h3>
-              <div class="book-card-sub">Farmer</div>
-              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
-            </div>
-          </div>
-          <p class="series-more">More careers are on the way. What job should kids color next?<a href="contact.html?topic=job#contact-form">Suggest a job &rarr;</a></p>
-        </div>
         <div class="book-group shelf-target" id="activity">
           <h3 class="book-group-label">Coloring &amp; Activity Books</h3>
           <p class="book-group-note">Dinosaurs, big machines, and summer fun.</p>
@@ -711,22 +738,22 @@
             <a href="https://www.amazon.com/Dinosaurs-Action-Coloring-Adventures-Morell/dp/B0DVLNJSN5" target="_blank" class="book-card">
               <img src="assets/img/web/dinosaur-action.webp" alt="Dinosaurs in Action &amp; Coloring Adventures, cover" width="159" height="200" loading="lazy" decoding="async">
               <h3 class="book-card-title">Dinosaurs in Action</h3>
-              <span class="book-card-cta">View on Amazon</span>
+              <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <a href="https://www.amazon.com/My-Big-Dinosaur-Coloring-Activity/dp/B0DW3K3YMT" target="_blank" class="book-card">
               <img src="assets/img/web/dino-activity.webp" alt="My Big Dinosaur Coloring &amp; Activity Book, cover" width="159" height="200" loading="lazy" decoding="async">
               <h3 class="book-card-title">My Big Dinosaur</h3>
-              <span class="book-card-cta">View on Amazon</span>
+              <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <a href="https://www.amazon.com/Big-Machine-Hard-Workers-Adventures/dp/B0DVRJ99Y7" target="_blank" class="book-card">
               <img src="assets/img/web/machines.webp" alt="Big Machines &amp; Hard Workers: Coloring Adventures, cover" width="159" height="200" loading="lazy" decoding="async">
               <h3 class="book-card-title">Big Machines</h3>
-              <span class="book-card-cta">View on Amazon</span>
+              <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <a href="https://www.amazon.com/Summer-Coloring-Book-Sara-Morell/dp/B0DVC597Z5" target="_blank" class="book-card">
               <img src="assets/img/web/summer.webp" alt="Summer Coloring Book, cover" width="159" height="200" loading="lazy" decoding="async">
               <h3 class="book-card-title">Summer Coloring</h3>
-              <span class="book-card-cta">View on Amazon</span>
+              <span class="book-card-cta">Buy on Amazon</span>
             </a>
           </div>
         </div>
@@ -738,7 +765,7 @@
               <img src="assets/img/web/shineon-wave.webp" alt="Shine On: Daily Gratitude Journal for Teens, cover" width="159" height="200" loading="lazy" decoding="async">
               <h3 class="book-card-title">Shine On</h3>
               <div class="book-card-sub">Daily Gratitude Journal</div>
-              <span class="book-card-cta">View on Amazon</span>
+              <span class="book-card-cta">Buy on Amazon</span>
             </a>
           </div>
         </div>
