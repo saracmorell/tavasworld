@@ -559,6 +559,26 @@
       .shelf-tabs { justify-content: flex-start; padding: 10px 16px; }
       .shelf-tabs a { padding: 7px 14px; font-size: 0.64rem; }
     }
+
+    /* ── Readability pass (Sara, 2026-12-05): bigger, easier-to-read card text. Library page only. ── */
+    .book-card .book-card-cta { font-size: 14px; padding: 14px 26px; letter-spacing: 0.06em; min-height: 48px; }
+    .book-card .book-card-title, .book-card .series-title { font-size: 20px; }
+    .book-card .book-card-desc { font-family: 'Montserrat', sans-serif; font-style: normal; font-size: 15px; line-height: 1.6; max-width: 280px; margin: 6px auto 10px; }
+    .book-card .book-card-price { font-size: 16px; }
+    .book-card .book-card-eyebrow { font-size: 12px; }
+    .book-card .coming-cta { font-size: 12px; padding: 14px 24px; min-height: 48px; letter-spacing: 0.06em; }
+    .book-group-inside { font-size: 15px; }
+    @media (max-width: 768px) {
+      .books-grid > *, .series-grid > * { flex: 0 0 74%; max-width: 280px; }
+      .book-card .book-card-title, .book-card .series-title { font-size: 20px; }
+      .book-card .book-card-desc { font-size: 16px; line-height: 1.55; margin: 4px auto 10px; }
+      .book-card .book-card-price { font-size: 16px; }
+      .book-card .book-card-eyebrow { font-size: 12px; letter-spacing: 0.1em; }
+      .book-card .book-card-cta { font-size: 14px; padding: 14px 22px; min-height: 48px; }
+      .book-card .coming-cta { font-size: 12px; padding: 14px 22px; min-height: 48px; }
+      .book-card img { height: 220px; }
+      .book-group-inside { font-size: 15px; }
+    }
   </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
   <!-- Google Analytics (Sara, 2026-12-03): visit statistics for tavasworld.com. Described on the Privacy page. -->
@@ -622,7 +642,7 @@
               <div class="book-card-eyebrow">Construction</div>
               <h3 class="book-card-title">BUILD IT!</h3>
               <div class="book-card-sub book-card-desc">From the surveyor to the finished building: the machines, tools, and trades that build.</div>
-              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <div class="book-card-note book-card-price">$9.99</div>
               <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <a href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" class="book-card">
@@ -630,7 +650,7 @@
               <div class="book-card-eyebrow">Auto Mechanic</div>
               <h3 class="book-card-title">FIX IT!</h3>
               <div class="book-card-sub book-card-desc">Step into the repair shop: engines, brakes, tires, and the tools mechanics use.</div>
-              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <div class="book-card-note book-card-price">$9.99</div>
               <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <a href="https://www.amazon.com/dp/B0HT956955" target="_blank" class="book-card">
@@ -638,7 +658,7 @@
               <div class="book-card-eyebrow">HVAC Technician</div>
               <h3 class="book-card-title">COOL IT!</h3>
               <div class="book-card-sub book-card-desc">Thermostats, furnaces, AC units, and how HVAC techs keep homes comfortable.</div>
-              <div class="book-card-note book-card-price">Paperback · $9.99</div>
+              <div class="book-card-note book-card-price">$9.99</div>
               <span class="book-card-cta">Buy on Amazon</span>
             </a>
             <div class="book-card coming-card" aria-label="WIRE IT! Electrician coloring book, coming soon">
