@@ -451,6 +451,11 @@
     .book-group-label::before, .book-group-label::after { content: ""; flex: 0 1 90px; height: 0.5px; background: rgba(212,168,83,0.35); }
     .book-group-note { font-family: 'Playfair Display', serif; font-size: 0.98rem; color: var(--cream-mid); margin: 10px auto 0; max-width: 560px; line-height: 1.7; }
     .books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 220px)); justify-content: center; gap: 24px; margin-top: 28px; }
+    /* Desktop shelves (Sara, 2026-12-05): at most 3 books per row, every row centered, so 6 books sit as 3 + 3 and an odd last book is centered. */
+    @media (min-width: 769px) {
+      .books-grid { display: flex; flex-wrap: wrap; justify-content: center; max-width: 720px; margin-left: auto; margin-right: auto; }
+      .books-grid > * { flex: 0 0 220px; }
+    }
     .book-card { background: rgba(212,168,83,0.04); border: 0.5px solid var(--border); border-radius: 12px; padding: 20px; text-align: center; text-decoration: none; transition: border-color 0.25s, background 0.25s, transform 0.2s; display: flex; flex-direction: column; align-items: center; }
     .book-card:hover { border-color: rgba(212,168,83,0.3); background: rgba(212,168,83,0.07); transform: translateY(-4px); text-decoration: none; }
     .book-card img { width: 100%; height: 200px; object-fit: contain; border-radius: 6px; margin-bottom: 14px; background: rgba(212,168,83,0.04); display: block; }
@@ -688,6 +693,12 @@
               <div class="coming-wrap"><img src="assets/img/web/pipeit.webp" alt="PIPE IT! A Plumber Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
               <h3 class="book-card-title">PIPE IT!</h3>
               <div class="book-card-sub">Plumber</div>
+              <span class="coming-cta" aria-hidden="true">Coming Soon</span>
+            </div>
+            <div class="book-card coming-card" aria-label="FARM IT! Farmer coloring book, coming soon">
+              <div class="coming-wrap"><img src="assets/img/web/farmit.webp" alt="FARM IT! A Farmer Coloring Book for Kids, cover" width="155" height="200" loading="lazy" decoding="async"></div>
+              <h3 class="book-card-title">FARM IT!</h3>
+              <div class="book-card-sub">Farmer</div>
               <span class="coming-cta" aria-hidden="true">Coming Soon</span>
             </div>
           </div>
