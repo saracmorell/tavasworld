@@ -126,6 +126,7 @@ img, svg, video { max-width: 100%; }
 @keyframes ttpulse { 0% { box-shadow: 0 0 0 0 rgba(242,213,142,.75); } 70% { box-shadow: 0 0 0 20px rgba(212,168,83,0); } 100% { box-shadow: 0 0 0 0 rgba(212,168,83,0); } }
 .tt-hint { font-family: 'Montserrat',sans-serif; font-size: .75rem; color: #CDB485; margin: 0; }
 @media (prefers-reduced-motion: reduce) { .tt-demo .tt-play { animation: none !important; } .tt-demo:not(.playing) .tt-play { box-shadow: 0 0 0 6px rgba(242,213,142,.35); } .tt-page img { transition: none; } }
+.tales-price { font-size: 1rem; color: var(--cream); margin: 4px 0 18px; font-weight: 600; }
 .tales-note { font-size: 0.8rem; color: var(--cream-low); margin: -16px 0 24px; }
 .split-media { display: flex; justify-content: center; align-items: center; }
 .split-copy .sec-label, .split-copy .sec-headline, .split-copy .sec-body { text-align: left; margin-left: 0; }
@@ -178,6 +179,7 @@ img, svg, video { max-width: 100%; }
 .split-copy .sec-body { margin-left: auto; margin-right: auto; }
 .split-copy .btn-ghost, .split-copy .btn-primary-gold { display: flex; margin-left: auto; margin-right: auto; max-width: 320px; }
 .split-copy .store-badges { justify-content: center; }
+.tales-price { text-align: center; }
 .book-stack { gap: 10px; padding: 24px 12px; }
 .book-stack img { width: 30%; }
 .book-stack img:nth-child(2) { width: 34%; }
@@ -506,6 +508,7 @@ img, svg, video { max-width: 100%; }
               <p>Big text, dyslexia-friendly fonts, high contrast, and dark mode.</p>
             </div>
           </div>
+          <p class="tales-price">14 days free. Then $4.99 a month, or $39.99 a year in the app.</p>
           <a href="https://tavastales.com/" target="_blank" rel="noopener" class="btn-primary-gold">Start free trial</a>
           <div class="store-badges" style="margin-top:16px">
             <a href="https://apps.apple.com/app/id6834112332" target="_blank" rel="noopener" class="store-badge" aria-label="Download Tavas Tales on the App Store"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.28 1.86-3.38 1.95-3.43-1.06-1.55-2.71-1.77-3.3-1.79-1.4-.14-2.74.83-3.45.83-.71 0-1.81-.81-2.98-.79-1.53.02-2.94.89-3.73 2.26-1.59 2.76-.41 6.84 1.14 9.08.76 1.1 1.66 2.33 2.84 2.29 1.14-.05 1.57-.74 2.95-.74 1.38 0 1.77.74 2.98.71 1.23-.02 2.01-1.12 2.76-2.22.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.9c.63-.76 1.05-1.82.94-2.88-.9.04-2 .6-2.65 1.36-.58.67-1.09 1.75-.95 2.78 1 .08 2.03-.51 2.66-1.26z"/></svg><span><small>Download on the</small>App Store</span></a>
