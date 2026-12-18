@@ -77,6 +77,13 @@
     .buy.alt { background: none; color: #F6CF6A; border: 1px solid rgba(212,168,83,.7); }
     @media (min-width: 900px) { .brows, .sublabel { max-width: 620px; margin-left: auto; margin-right: auto; } }
     .amz { display: flex; justify-content: center; margin: 16px auto 4px; } .amz img { height: 30px; width: auto; display: block; }
+    /* Quick menu (Sara, 2026-12-18): one tap to each product from "link in bio". */
+    .menu { display: grid; gap: 10px; margin-top: 24px; }
+    .menu .brow .thumb { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; }
+    .menu .brow .thumb.emblem { object-fit: contain; box-shadow: none; }
+    .menu .brow .go-arrow { flex: none; color: #F6CF6A; font-size: 1.1rem; }
+    .menu .btxt small { text-wrap: balance; }
+    @media (min-width: 900px) { .menu { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; } }
     a:focus-visible { outline: 2px solid #D4A853; outline-offset: 3px; }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tavas World LLC","url":"https://www.tavasworld.com","logo":"https://www.tavasworld.com/assets/img/icon-512.png","sameAs":["https://www.facebook.com/TavasWorldHQ","https://www.instagram.com/tavasworld/","https://www.tiktok.com/@tavasworldhq","https://www.youtube.com/@TavasWorldHQ","https://x.com/TavasWorldLLC","https://www.linkedin.com/company/109286368/"]}</script>
@@ -92,7 +99,30 @@
       <p>Apps, career tools &amp; children's books for real life</p>
     </header>
 
-    <h2 class="label">Shop the books</h2>
+    <nav class="menu" aria-label="Choose a Tavas World product">
+      <a class="brow" href="https://tavastales.com">
+        <img class="thumb" src="assets/img/web/tavas-tales-app-icon.webp" alt="">
+        <span class="btxt"><b>Tavas Tales</b><small>Storybooks read in the voices of the people who love them</small></span>
+        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+      </a>
+      <a class="brow" href="https://tavas.app">
+        <img class="thumb" src="assets/img/web/tavas-app-icon.webp" alt="">
+        <span class="btxt"><b>Tavas</b><small>Wellness &amp; peptide tracker</small></span>
+        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+      </a>
+      <a class="brow" href="https://tavascompass.com">
+        <img class="thumb emblem" src="assets/img/web/compass-emblem.webp" alt="">
+        <span class="btxt"><b>Tavas Compass</b><small>Is your career future&#8209;proof? Find out free.</small></span>
+        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+      </a>
+      <a class="brow" href="#books">
+        <img class="thumb" src="assets/img/web/farmit.webp" alt="">
+        <span class="btxt"><b>Color &amp; Learn books</b><small>Coloring books for ages 3 to 6</small></span>
+        <i class="bi bi-chevron-down go-arrow" aria-hidden="true"></i>
+      </a>
+    </nav>
+
+    <h2 class="label" id="books">Shop the books</h2>
     <p class="sublabel">Color &amp; Learn coloring books &middot; Ages 3&ndash;6</p>
     <div class="brows">
       <a class="brow" href="https://www.amazon.com/dp/B0HV16HGQ8" target="_blank" rel="noopener">
