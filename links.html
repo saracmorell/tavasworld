@@ -89,6 +89,16 @@
     .pstores a { display: inline-flex; line-height: 0; border-radius: 8px; }
     .pstores img { height: 36px; width: auto; display: block; }
     @media (min-width: 900px) { .menu { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; } }
+    .drop summary { list-style: none; cursor: pointer; }
+    .drop summary::-webkit-details-marker { display: none; }
+    .drop .go-arrow { transition: transform .25s; }
+    .drop[open] .go-arrow { transform: rotate(180deg); }
+    .drop .inner { padding: 0 10px 12px; gap: 8px; }
+    .drop .inner .brow { background: rgba(0,0,0,.18); }
+    .menu .drop .inner .thumb { width: 46px; height: 60px; border-radius: 4px; }
+    .menu .drop .inner .thumb.sq { height: 46px; }
+    .amz { margin-top: 26px; }
+    @media (min-width: 900px) { .menu .drop { grid-column: 1 / -1; } }
     a:focus-visible { outline: 2px solid #D4A853; outline-offset: 3px; }
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tavas World LLC","url":"https://www.tavasworld.com","logo":"https://www.tavasworld.com/assets/img/icon-512.png","sameAs":["https://www.facebook.com/TavasWorldHQ","https://www.instagram.com/tavasworld/","https://www.tiktok.com/@tavasworldhq","https://www.youtube.com/@TavasWorldHQ","https://x.com/TavasWorldLLC","https://www.linkedin.com/company/109286368/"]}</script>
@@ -134,57 +144,86 @@
           <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
         </a>
       </div>
-      <div class="pcard">
-        <a class="brow" href="#books">
+      <details class="pcard drop">
+        <summary class="brow">
           <img class="thumb" src="assets/img/web/farmit.webp" alt="">
           <span class="btxt"><b>Color &amp; Learn books</b><small>Coloring books for ages 3 to 6</small></span>
           <i class="bi bi-chevron-down go-arrow" aria-hidden="true"></i>
+        </summary>
+        <div class="brows inner">
+        <a class="brow" href="https://www.amazon.com/dp/B0HV16HGQ8" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/wireit.webp" alt="WIRE IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>WIRE IT!</b><small>Electrician</small></span>
+          <span class="buy">Buy on Amazon</span>
         </a>
-      </div>
+        <a class="brow" href="https://www.amazon.com/dp/B0HV1DK7V3" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/pipeit.webp" alt="PIPE IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>PIPE IT!</b><small>Plumber</small></span>
+          <span class="buy">Buy on Amazon</span>
+        </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/buildit.webp" alt="BUILD IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>BUILD IT!</b><small>Construction</small></span>
+          <span class="buy">Buy on Amazon</span>
+        </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/fixit.webp" alt="FIX IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>FIX IT!</b><small>Auto mechanic</small></span>
+          <span class="buy">Buy on Amazon</span>
+        </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HT956955" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/coolit.webp" alt="COOL IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>COOL IT!</b><small>HVAC technician</small></span>
+          <span class="buy">Buy on Amazon</span>
+        </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HVWDG5GX" target="_blank" rel="noopener">
+          <img class="thumb" src="assets/img/web/farmit.webp" alt="FARM IT! coloring book cover" loading="lazy">
+          <span class="btxt"><b>FARM IT!</b><small>Farmer</small></span>
+          <span class="buy">Buy on Amazon</span>
+        </a>
+        </div>
+      </details>
+      <details class="pcard drop">
+        <summary class="brow">
+          <img class="thumb" src="assets/img/web/rs2-cover.webp" alt="">
+          <span class="btxt"><b>Raspen &amp; Sylas</b><small>Picture books with a life lesson in every story</small></span>
+          <i class="bi bi-chevron-down go-arrow" aria-hidden="true"></i>
+        </summary>
+        <div class="brows inner">
+        <a class="brow" href="https://www.amazon.com/dp/B0DSR2FYJH" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs1-v5.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 1: A Tale of Friendship, cover" loading="lazy">
+        <span class="btxt"><b>Book 1</b><small>A Tale of Friendship</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0DSQQ7F3H" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs2-v6.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 2: The Bear That Won&#39;t Share, cover" loading="lazy">
+        <span class="btxt"><b>Book 2</b><small>The Bear That Won&#39;t Share</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HRHTCJGW" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs3.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 3: Rune the Sneaky Raccoon, cover" loading="lazy">
+        <span class="btxt"><b>Book 3</b><small>Rune the Sneaky Raccoon</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HRJNFJGK" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs4.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 4: Koa Discovers Courage, cover" loading="lazy">
+        <span class="btxt"><b>Book 4</b><small>Koa Discovers Courage</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HRVMYNLH" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs5-v3.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 5: Pax Finds His Voice, cover" loading="lazy">
+        <span class="btxt"><b>Book 5</b><small>Pax Finds His Voice</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        <a class="brow" href="https://www.amazon.com/dp/B0HS2VN4WS" target="_blank" rel="noopener">
+        <img class="thumb sq" src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs6-v2.jpg?width=160&amp;height=160&amp;resize=contain&amp;quality=85" alt="Raspen &amp; Sylas Book 6: Bodhi&#39;s Not So Perfect Plan, cover" loading="lazy">
+        <span class="btxt"><b>Book 6</b><small>Bodhi&#39;s Not So Perfect Plan</small></span>
+        <span class="buy">Buy on Amazon</span>
+      </a>
+        </div>
+      </details>
     </nav>
 
-    <h2 class="label" id="books">Shop the books</h2>
-    <p class="sublabel">Color &amp; Learn coloring books &middot; Ages 3 to 6</p>
-    <div class="brows">
-      <a class="brow" href="https://www.amazon.com/dp/B0HV16HGQ8" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/wireit.webp" alt="WIRE IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>WIRE IT!</b><small>Electrician</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-      <a class="brow" href="https://www.amazon.com/dp/B0HV1DK7V3" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/pipeit.webp" alt="PIPE IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>PIPE IT!</b><small>Plumber</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-      <a class="brow" href="https://www.amazon.com/dp/B0HTF672LQ" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/buildit.webp" alt="BUILD IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>BUILD IT!</b><small>Construction</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-      <a class="brow" href="https://www.amazon.com/dp/B0HT93XSRW" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/fixit.webp" alt="FIX IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>FIX IT!</b><small>Auto mechanic</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-      <a class="brow" href="https://www.amazon.com/dp/B0HT956955" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/coolit.webp" alt="COOL IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>COOL IT!</b><small>HVAC technician</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-      <a class="brow" href="https://www.amazon.com/dp/B0HVWDG5GX" target="_blank" rel="noopener">
-        <img class="thumb" src="assets/img/web/farmit.webp" alt="FARM IT! coloring book cover" loading="lazy">
-        <span class="btxt"><b>FARM IT!</b><small>Farmer</small></span>
-        <span class="buy">Buy on Amazon</span>
-      </a>
-    </div>
-    <p class="sublabel">Picture books</p>
-    <div class="brows">
-      <a class="brow" href="books.html#raspen-sylas">
-        <img class="thumb sq" src="assets/img/web/rs2-cover.webp" alt="The Adventures of Raspen and Sylas book cover" loading="lazy">
-        <span class="btxt"><b>Raspen &amp; Sylas</b><small>Life lessons in every story</small></span>
-        <span class="buy alt">See series</span>
-      </a>
-    </div>
     <a class="amz" href="https://www.amazon.com/stores/Sara-C-Morell/author/B0DVC9X3VJ" target="_blank" rel="noopener" aria-label="Tavas World books available at Amazon"><img src="assets/img/badges/available-at-amazon-rev.png" alt="Available at Amazon" height="30"></a>
     <a class="shop" href="books.html">See all books <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
 
