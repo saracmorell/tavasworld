@@ -186,6 +186,7 @@
   background: var(--tw-nav-deep);
   border-top: 0.5px solid var(--tw-nav-border);
   padding: 36px 48px 28px;
+  line-height: normal; /* Sara 2026-12-18: compact footer on every page, like the links page */
 }
 
 .site-footer .footer-inner {
