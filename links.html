@@ -83,6 +83,11 @@
     .menu .brow .thumb.emblem { object-fit: contain; box-shadow: none; }
     .menu .brow .go-arrow { flex: none; color: #F6CF6A; font-size: 1.1rem; }
     .menu .btxt small { text-wrap: balance; }
+    .pcard { background: linear-gradient(180deg,#3A2818,#22170D); border: 1px solid rgba(212,168,83,.3); border-radius: 14px; overflow: hidden; }
+    .pcard .brow { border: 0; border-radius: 0; background: none; }
+    .pstores { display: flex; justify-content: center; gap: 10px; padding: 0 12px 12px; }
+    .pstores a { display: inline-flex; line-height: 0; border-radius: 8px; }
+    .pstores img { height: 36px; width: auto; display: block; }
     @media (min-width: 900px) { .menu { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin-left: auto; margin-right: auto; } }
     a:focus-visible { outline: 2px solid #D4A853; outline-offset: 3px; }
   </style>
@@ -100,26 +105,42 @@
     </header>
 
     <nav class="menu" aria-label="Choose a Tavas World product">
-      <a class="brow" href="https://tavastales.com">
-        <img class="thumb" src="assets/img/web/tavas-tales-app-icon.webp" alt="">
-        <span class="btxt"><b>Tavas Tales</b><small>Storybooks read in the voices of the people who love them</small></span>
-        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
-      </a>
-      <a class="brow" href="https://tavas.app">
-        <img class="thumb" src="assets/img/web/tavas-app-icon.webp" alt="">
-        <span class="btxt"><b>Tavas</b><small>Wellness &amp; peptide tracker</small></span>
-        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
-      </a>
-      <a class="brow" href="https://tavascompass.com">
-        <img class="thumb emblem" src="assets/img/web/compass-emblem.webp" alt="">
-        <span class="btxt"><b>Tavas Compass</b><small>Is your career future&#8209;proof? Find out free.</small></span>
-        <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
-      </a>
-      <a class="brow" href="#books">
-        <img class="thumb" src="assets/img/web/farmit.webp" alt="">
-        <span class="btxt"><b>Color &amp; Learn books</b><small>Coloring books for ages 3 to 6</small></span>
-        <i class="bi bi-chevron-down go-arrow" aria-hidden="true"></i>
-      </a>
+      <div class="pcard">
+        <a class="brow" href="https://tavas.app">
+          <img class="thumb" src="assets/img/web/tavas-app-icon.webp" alt="">
+          <span class="btxt"><b>Tavas</b><small>Wellness &amp; peptide tracker</small></span>
+          <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+        </a>
+        <div class="pstores">
+          <a href="https://apps.apple.com/app/id6832662303" target="_blank" rel="noopener" aria-label="Download Tavas on the App Store"><img src="assets/img/badges/app-store-black.svg" alt="Download on the App Store" height="36"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.shineon.journal" target="_blank" rel="noopener" aria-label="Get Tavas on Google Play"><img src="assets/img/badges/google-play-black.png" alt="Get it on Google Play" height="36"></a>
+        </div>
+      </div>
+      <div class="pcard">
+        <a class="brow" href="https://tavastales.com">
+          <img class="thumb" src="assets/img/web/tavas-tales-app-icon.webp" alt="">
+          <span class="btxt"><b>Tavas Tales</b><small>Storybooks read in the voices of the people who love them</small></span>
+          <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+        </a>
+        <div class="pstores">
+          <a href="https://apps.apple.com/app/id6834112332" target="_blank" rel="noopener" aria-label="Download Tavas Tales on the App Store"><img src="assets/img/badges/app-store-black.svg" alt="Download on the App Store" height="36"></a>
+          <a href="https://play.google.com/store/apps/details?id=com.tavasworld.tavastales" target="_blank" rel="noopener" aria-label="Get Tavas Tales on Google Play"><img src="assets/img/badges/google-play-black.png" alt="Get it on Google Play" height="36"></a>
+        </div>
+      </div>
+      <div class="pcard">
+        <a class="brow" href="https://tavascompass.com">
+          <img class="thumb emblem" src="assets/img/web/compass-emblem.webp" alt="">
+          <span class="btxt"><b>Tavas Compass</b><small>Is your career future&#8209;proof? Find out free.</small></span>
+          <i class="bi bi-chevron-right go-arrow" aria-hidden="true"></i>
+        </a>
+      </div>
+      <div class="pcard">
+        <a class="brow" href="#books">
+          <img class="thumb" src="assets/img/web/farmit.webp" alt="">
+          <span class="btxt"><b>Color &amp; Learn books</b><small>Coloring books for ages 3 to 6</small></span>
+          <i class="bi bi-chevron-down go-arrow" aria-hidden="true"></i>
+        </a>
+      </div>
     </nav>
 
     <h2 class="label" id="books">Shop the books</h2>
