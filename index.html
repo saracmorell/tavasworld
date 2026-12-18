@@ -73,7 +73,7 @@ img, svg, video { max-width: 100%; }
 .scroll-cue { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); color: var(--gold-dim); font-size: 1.4rem; animation: riseIn 1.4s ease 0.8s both, nudge 2.4s ease-in-out 1.6s infinite; text-decoration: none; }
 @keyframes nudge { 0%,100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, 6px); } }
 .sec-label { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; display: block; text-align: center; }
-.sec-headline { font-family: 'Libre Baskerville', serif; font-size: clamp(2rem, 4vw, 2.9rem); font-weight: 700; color: var(--cream); line-height: 1.12; margin-bottom: 16px; text-align: center; }
+.sec-headline { font-family: 'Libre Baskerville', serif; font-size: clamp(1.5rem, 2.2vw, 1.9rem); font-weight: 400; /* Sara 2026-12-18: same size and weight as tavastales.com */ color: var(--cream); line-height: 1.25; margin-bottom: 16px; text-align: center; }
 .sec-body { font-size: 0.95rem; color: var(--cream-low); line-height: 1.85; max-width: 540px; margin: 0 auto 36px; text-align: center; }
 .ways { padding: 56px 48px; background: var(--choc-dark); border-top: 0.5px solid var(--border); }
 .ways-inner { max-width: 1140px; margin: 0 auto; }
@@ -274,6 +274,7 @@ img, svg, video { max-width: 100%; }
 
 /* Eyebrow moved under TAVAS WORLD as its tagline (Sara, 2026-12-02) */
 .hero-eyebrow.hero-eyebrow-below { margin: 4px auto 22px; }
+.sec-headline { text-wrap: balance; } .sec-headline .gold-key { color: var(--gold); }
 </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 <script type="application/ld+json">
@@ -393,7 +394,7 @@ img, svg, video { max-width: 100%; }
       <div class="split-inner">
         <div class="split-copy">
           <span class="sec-label">Tavas</span>
-          <h2 class="sec-headline">Why juggle multiple apps for your wellness?</h2>
+          <h2 class="sec-headline">Why juggle multiple apps for <span class="gold-key">your wellness?</span></h2>
           <p class="sec-body">Meet Maya, your intelligent wellness companion that does the work for you. Tavas brings your shots, supplements, water, weight, workouts, recipes, reminders, and journal into one app. Just tell Maya.</p>
           <div class="app-grid">
             <div class="app-feat">
@@ -461,7 +462,7 @@ img, svg, video { max-width: 100%; }
         </div>
         <div class="split-copy">
           <span class="sec-label">Tavas Compass</span>
-          <h2 class="sec-headline">Know where you stand.<br>Know what&rsquo;s next.</h2>
+          <h2 class="sec-headline">Know where you stand.<br><span class="gold-key">Know what&rsquo;s next.</span></h2>
           <p class="sec-body">Career tools built for what work is becoming. Take the free Career Resilience Snapshot in minutes, then get your Career Compass Report: your strengths, your risks, and your next moves, in one clear plan.</p>
           <div class="app-grid compass-grid">
             <div class="app-feat">
@@ -489,7 +490,7 @@ img, svg, video { max-width: 100%; }
       <div class="split-inner">
         <div class="split-copy">
           <span class="sec-label">Tavas Tales &middot; Now on iPhone and Android</span>
-          <h2 class="sec-headline">Family memories.<br>Your voice.</h2>
+          <h2 class="sec-headline">Family memories.<br><span class="gold-key">Your voice.</span></h2>
           <p class="sec-body">A storybook app for families. Make a storybook from your family photos, or pick one of our picture books. Record it in your voice. They can listen anytime, from anywhere.</p>
           <div class="app-grid">
             <div class="app-feat">
@@ -561,7 +562,7 @@ img, svg, video { max-width: 100%; }
         </div>
         <div class="split-copy">
           <span class="sec-label">Stories children carry with them.</span>
-          <h2 class="sec-headline">Kindness, curiosity, and courage in every story.</h2>
+          <h2 class="sec-headline">Kindness, curiosity, and courage <span class="gold-key">in every story.</span></h2>
           <p class="sec-body">Picture books that build character and coloring books that teach real-world jobs, from The Adventures of Raspen &amp; Sylas to the Color &amp; Learn series.</p>
           <a href="books.html" class="btn-ghost">Explore the Library</a>
         </div>
