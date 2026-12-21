@@ -329,6 +329,24 @@ img, svg, video { max-width: 100%; }
   .fd-copy .store-badge { height: 44px; padding: 0 10px; gap: 7px; font-size: .84rem; }
   .fd-copy .store-badge small { font-size: .6rem; }
 }
+
+/* Front door v2 (Sara, 2026-12-21): matching icon on every card, no badges, buttons line up */
+.fd-tile { justify-content: flex-start; }
+.fd-copy { flex: 1; }
+.fd-actions { margin-top: auto; margin-bottom: 0; }
+.fd-media { height: auto; margin-bottom: 24px; }
+.fd-icon { width: 128px; height: 128px; border-radius: 30px; overflow: hidden; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 50% 35%, #3A2614 0%, #1A1109 75%); border: 1px solid rgba(212,168,83,.4);
+  box-shadow: 0 18px 34px rgba(0,0,0,.5), 0 0 30px rgba(212,168,83,.12); }
+.fd-icon img { width: 100%; height: 100%; max-height: none; object-fit: cover; filter: none; border-radius: 0; }
+.fd-icon .fd-emblem { width: 80%; height: 80%; object-fit: contain; }
+.fd-icon img.fd-emblem { width: 100%; height: 100%; transform: scale(1.18); }
+.fd-app .fd-media img, .fd-compass .fd-media img, .fd-tales .fd-media img { max-height: none; }
+@media (max-width: 860px) {
+  .fd-media { height: auto; margin-bottom: 18px; }
+  .fd-icon { width: 96px; height: 96px; border-radius: 22px; }
+  .fd-tales .fd-media { height: auto; }
+}
 </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 <script type="application/ld+json">
@@ -414,27 +432,21 @@ img, svg, video { max-width: 100%; }
       <h1 class="hero-wordmark">Tavas <span>World</span></h1>
       <p class="hero-eyebrow shimmer hero-eyebrow-below">Inspired by Freedom &middot; Navigating Life with Intention</p>
       <p class="hero-intro">Career, wellness, and stories, made to help you move forward.</p>
-      <a href="#products" class="hero-cue" aria-label="See the Tavas family">The Tavas family <span aria-hidden="true">&darr;</span></a>
     </section>
     <!-- Front door (Sara, 2026-12-21): one tile per product, details live on each product's own site -->
     <section class="fd" id="products">
       <div class="fd-grid">
         <article class="fd-tile fd-app" id="app">
-          <div class="fd-media"><img src="assets/img/web/tavas-app-light.webp" alt="The Tavas app home screen" width="1400" height="1938" loading="lazy" decoding="async"></div>
+          <div class="fd-media"><div class="fd-icon"><img src="assets/img/web/tavas-app-icon.webp" alt="Tavas app icon" width="256" height="256" loading="lazy" decoding="async"></div></div>
           <div class="fd-copy">
             <span class="fd-label">Tavas</span>
             <h2 class="fd-head">Your AI wellness and <span class="gold-key">peptide companion.</span></h2>
             <p class="fd-line">Log shots, water, weight, and workouts just by talking.</p>
-            <div class="fd-actions"><a href="https://tavas.app" class="btn-primary-gold">Try Tavas</a></div>
-            <div class="store-badges">
-            <a href="https://apps.apple.com/app/id6832662303" target="_blank" rel="noopener" class="store-badge" aria-label="Download Tavas on the App Store"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.28 1.86-3.38 1.95-3.43-1.06-1.55-2.71-1.77-3.3-1.79-1.4-.14-2.74.83-3.45.83-.71 0-1.81-.81-2.98-.79-1.53.02-2.94.89-3.73 2.26-1.59 2.76-.41 6.84 1.14 9.08.76 1.1 1.66 2.33 2.84 2.29 1.14-.05 1.57-.74 2.95-.74 1.38 0 1.77.74 2.98.71 1.23-.02 2.01-1.12 2.76-2.22.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.9c.63-.76 1.05-1.82.94-2.88-.9.04-2 .6-2.65 1.36-.58.67-1.09 1.75-.95 2.78 1 .08 2.03-.51 2.66-1.26z"/></svg><span><small>Download on the</small>App Store</span></a>
-            <a href="https://play.google.com/store/apps/details?id=com.shineon.journal" target="_blank" rel="noopener" class="store-badge" aria-label="Get Tavas on Google Play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#34A853" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.7 2.1c1.1.6 1.1 1.7 0 2.3l-3.7 2.2z"/><path fill="#EA4335" d="M16.7 15.3 13.4 12l-9.8 9.7c.4.2.9.2 1.4-.1l11.7-6.3z"/><path fill="#4285F4" d="M16.7 8.7 5 2.4c-.5-.3-1-.3-1.4-.1l9.8 9.7 3.3-3.3z"/></svg><span><small>Get it on</small>Google Play</span></a>
-          </div>
-            <p class="fd-note">Free to start &middot; Premium free for 14 days</p>
+            <div class="fd-actions"><a href="https://tavas.app" class="btn-primary-gold">Try Tavas free</a></div>
           </div>
         </article>
         <article class="fd-tile fd-compass" id="compass">
-          <div class="fd-media"><img src="assets/img/web/compass-emblem.webp" alt="Tavas Compass emblem" width="320" height="320" loading="lazy" decoding="async"></div>
+          <div class="fd-media"><div class="fd-icon"><img class="fd-emblem" src="assets/img/web/compass-emblem.webp" alt="Tavas Compass emblem" width="320" height="320" loading="lazy" decoding="async"></div></div>
           <div class="fd-copy">
             <span class="fd-label">Tavas Compass</span>
             <h2 class="fd-head">Know where you stand. <span class="gold-key">Know what&rsquo;s next.</span></h2>
@@ -443,21 +455,16 @@ img, svg, video { max-width: 100%; }
           </div>
         </article>
         <article class="fd-tile fd-tales" id="tales">
-          <div class="fd-media"><img src="assets/img/web/tavas-tales-logo-gold.webp" alt="Tavas Tales" width="180" height="102" loading="lazy" decoding="async"></div>
+          <div class="fd-media"><div class="fd-icon"><img src="assets/img/web/tavas-tales-app-icon.webp" alt="Tavas Tales app icon" width="192" height="192" loading="lazy" decoding="async"></div></div>
           <div class="fd-copy">
             <span class="fd-label">Tavas Tales</span>
             <h2 class="fd-head">Family memories. Your voice. <span class="gold-key">A storybook they&rsquo;ll keep.</span></h2>
             <p class="fd-line">Turn family photos into storybooks, read in your voice.</p>
             <div class="fd-actions"><a href="https://tavastales.com" class="btn-primary-gold">Start free trial</a></div>
-            <div class="store-badges">
-            <a href="https://apps.apple.com/app/id6834112332" target="_blank" rel="noopener" class="store-badge" aria-label="Download Tavas Tales on the App Store"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.28 1.86-3.38 1.95-3.43-1.06-1.55-2.71-1.77-3.3-1.79-1.4-.14-2.74.83-3.45.83-.71 0-1.81-.81-2.98-.79-1.53.02-2.94.89-3.73 2.26-1.59 2.76-.41 6.84 1.14 9.08.76 1.1 1.66 2.33 2.84 2.29 1.14-.05 1.57-.74 2.95-.74 1.38 0 1.77.74 2.98.71 1.23-.02 2.01-1.12 2.76-2.22.87-1.27 1.23-2.51 1.25-2.57-.03-.01-2.39-.92-2.41-3.63zM14.1 5.9c.63-.76 1.05-1.82.94-2.88-.9.04-2 .6-2.65 1.36-.58.67-1.09 1.75-.95 2.78 1 .08 2.03-.51 2.66-1.26z"/></svg><span><small>Download on the</small>App Store</span></a>
-            <a href="https://play.google.com/store/apps/details?id=com.tavasworld.tavastales" target="_blank" rel="noopener" class="store-badge" aria-label="Get Tavas Tales on Google Play"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#34A853" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#FBBC04" d="m16.7 15.3-3.3-3.3 3.3-3.3 3.7 2.1c1.1.6 1.1 1.7 0 2.3l-3.7 2.2z"/><path fill="#EA4335" d="M16.7 15.3 13.4 12l-9.8 9.7c.4.2.9.2 1.4-.1l11.7-6.3z"/><path fill="#4285F4" d="M16.7 8.7 5 2.4c-.5-.3-1-.3-1.4-.1l9.8 9.7 3.3-3.3z"/></svg><span><small>Get it on</small>Google Play</span></a>
-          </div>
-            <p class="fd-note">14 days free, then $4.99 a month</p>
           </div>
         </article>
         <article class="fd-tile fd-books" id="library">
-          <div class="fd-media"><div class="books"><img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs1-v5.jpg?width=360&amp;height=360&amp;resize=contain&amp;quality=85" alt=""><img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs2-v6.jpg?width=360&amp;height=360&amp;resize=contain&amp;quality=85" alt=""><img src="https://mvzrlkxiwhcpbrxvzwev.supabase.co/storage/v1/render/image/public/site/covers/rs3.jpg?width=360&amp;height=360&amp;resize=contain&amp;quality=85" alt=""></div></div>
+          <div class="fd-media"><div class="fd-icon"><svg class="fd-emblem" viewBox="0 0 120 120" role="img" aria-label="Tavas Library books"><defs><linearGradient id="lbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE6A6"/><stop offset=".5" stop-color="#D4A853"/><stop offset="1" stop-color="#8A5C1C"/></linearGradient><linearGradient id="lbg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5C1C"/><stop offset=".5" stop-color="#F3D88B"/><stop offset="1" stop-color="#8A5C1C"/></linearGradient></defs><rect x="24" y="78" width="74" height="14" rx="3" fill="url(#lbg2)"/><rect x="30" y="62" width="64" height="14" rx="3" fill="url(#lbg2)" opacity=".92"/><rect x="34" y="24" width="15" height="36" rx="3" fill="url(#lbg)"/><rect x="52" y="30" width="13" height="30" rx="3" fill="url(#lbg)" opacity=".9"/><g transform="rotate(14 80 44)"><rect x="70" y="26" width="13" height="34" rx="3" fill="url(#lbg)"/></g><path d="M38 32h7M38 52h7M55 37h6M55 52h6M30 85h60M36 69h52" stroke="#3A2410" stroke-width="2" stroke-linecap="round" opacity=".55"/></svg></div></div>
           <div class="fd-copy">
             <span class="fd-label">Tavas Library</span>
             <h2 class="fd-head">Kindness, curiosity, and courage <span class="gold-key">in every story.</span></h2>
@@ -488,7 +495,6 @@ img, svg, video { max-width: 100%; }
         </div>
       </div>
       <nav class="footer-family" aria-label="The Tavas family">
-        <span class="footer-family-label">The Tavas family</span>
         <a href="https://tavas.app">Tavas</a>
         <a href="https://tavascompass.com">Tavas Compass</a>
         <a href="https://tavastales.com">Tavas Tales</a>
