@@ -352,6 +352,19 @@ img, svg, video { max-width: 100%; }
 .fd-compass .fd-icon, .fd-books .fd-icon { background: none; border: none; box-shadow: none; border-radius: 0; overflow: visible; }
 .fd-compass .fd-icon img.fd-emblem { transform: scale(1.22); filter: drop-shadow(0 0 26px rgba(212,168,83,.35)) drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
 .fd-books .fd-icon .fd-emblem { width: 118%; height: 118%; filter: drop-shadow(0 0 22px rgba(212,168,83,.3)) drop-shadow(0 14px 24px rgba(0,0,0,.5)); }
+
+/* Balance (Sara, 2026-12-21): readable sizes, nothing under ~12px; emblems optically matched to app icons */
+.hero-eyebrow { font-size: .78rem; }
+.fd-label { font-size: .78rem; }
+.fd-line { font-size: 1.06rem; }
+.fd-actions .btn-primary-gold { font-size: .84rem; padding: 16px 34px; }
+.fd-compass .fd-icon img.fd-emblem { transform: scale(1.12); }
+.fd-books .fd-icon .fd-emblem { width: 108%; height: 108%; }
+@media (max-width: 860px) {
+  .fd-head { font-size: 1.5rem; }
+  .fd-line { font-size: 1.03rem; }
+  .fd-actions .btn-primary-gold { font-size: .82rem; }
+}
 </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 <script type="application/ld+json">

@@ -80,7 +80,7 @@
 
 #navbar a {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -258,7 +258,7 @@
 .site-footer .footer-tagline {
   font-family: 'Montserrat', system-ui, sans-serif;
   font-style: normal;
-  font-size: 0.7rem;
+  font-size: 0.82rem;
   font-weight: 400;
   letter-spacing: 0.1em;
   color: #EFE4CC;
@@ -318,7 +318,7 @@
 
 .site-footer .footer-utility a {
   font-family: 'Montserrat', system-ui, sans-serif;
-  font-size: 0.66rem;
+  font-size: 0.8rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   color: #EFE4CC;
@@ -331,7 +331,7 @@
 
 .site-footer .footer-copy {
   font-family: 'Montserrat', system-ui, sans-serif;
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.06em;
   color: #EFE4CC;
   margin: 0;
@@ -356,7 +356,7 @@ body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .
 /* The Tavas family row (Sara, 2026-12-03): links to the other Tavas products, the same on every Tavas site. */
 .site-footer .footer-family { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 26px; padding: 22px 0; margin-top: 26px; border-top: 0.5px solid rgba(212,168,83,0.18); }
 .site-footer .footer-family-label { width: 100%; text-align: center; font-family: 'Montserrat', sans-serif; font-size: 0.62rem; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--tw-nav-gold, #D4A853); }
-.site-footer .footer-family a { font-family: 'Jost', 'Montserrat', sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--tw-nav-cream); text-decoration: none; transition: color 0.25s; }
+.site-footer .footer-family a { font-family: 'Jost', 'Montserrat', sans-serif; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--tw-nav-cream); text-decoration: none; transition: color 0.25s; }
 .site-footer .footer-family a:hover { color: var(--tw-nav-gold, #D4A853); }
 
 /* Tighter footer (Sara, 2026-12-03): one dividing line instead of two, about a third less space between sections. */
@@ -369,7 +369,7 @@ body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .
   .site-footer { padding: 24px 18px 20px; }
   .site-footer .footer-social { gap: 9px; }
   .site-footer .footer-family { gap: 6px 16px; }
-  .site-footer .footer-family a { font-size: 0.72rem; letter-spacing: 0.16em; }
+  .site-footer .footer-family a { font-size: 0.78rem; letter-spacing: 0.12em; }
 }
 
 /* Mid-size screens (Sara, 2026-12-03): with 8 menu items the row no longer fits beside the logo below about
@@ -384,3 +384,5 @@ body .page-hero h1, body .sec-title, body .sec-headline, body .signup h2, body .
 /* Gold dot between the Tavas family names, like tavastales.com (Sara, 2026-12-04) */
 .site-footer .footer-family { column-gap: 12px !important; }
 .site-footer .footer-family a + a::before { content: "\00B7"; color: var(--tw-nav-gold, #D4A853); margin-right: 12px; letter-spacing: 0; display: inline-block; }
+
+/* Readability (Sara, 2026-12-21): no menu or footer text under about 12px */
