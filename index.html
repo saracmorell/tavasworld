@@ -347,6 +347,12 @@ img, svg, video { max-width: 100%; }
   .fd-icon { width: 96px; height: 96px; border-radius: 22px; }
   .fd-tales .fd-media { height: auto; }
 }
+
+/* Medallions (Sara, 2026-12-21): circles, not app-icon squares, so Compass and Library don't read as apps */
+.fd-icon { border-radius: 50%; }
+.fd-icon img:not(.fd-emblem) { transform: scale(1.04); }
+@media (max-width: 860px) { .fd-icon { border-radius: 50%; } }
+.fd-books .fd-icon .fd-emblem { width: 96%; height: 96%; }
 </style>
   <link href="assets/css/site-nav.css" rel="stylesheet">
 <script type="application/ld+json">
